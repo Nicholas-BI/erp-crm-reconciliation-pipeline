@@ -1,0 +1,66 @@
+check_name,severity,entity_key,detail
+crm_matched_by_name,info,7700151,matched C10364
+crm_matched_by_name,info,7700152,matched C10371
+crm_matched_by_name,info,7700181,matched C10574
+crm_matched_by_name,info,7700187,matched C10616
+crm_matched_by_name,info,7700188,matched C10623
+crm_matched_by_name,info,7700230,matched C10917
+crm_matched_fuzzy,info,7700111,Ashford Cstings ~ Ashford Castings LLC (score 0.987)
+crm_matched_fuzzy,info,7700155,Copperline recision ~ Copperline Precision LLC (score 0.99)
+deal_matched_without_ref,info,990071,inferred order 105451
+deal_matched_without_ref,info,990072,inferred order 105471
+deal_matched_without_ref,info,990077,inferred order 105538
+deal_matched_without_ref,info,990092,inferred order 105902
+deal_matched_without_ref,info,990095,inferred order 106024
+deal_matched_without_ref,info,990103,inferred order 106232
+deal_matched_without_ref,info,990107,inferred order 106356
+deal_matched_without_ref,info,990117,inferred order 106476
+address_regression,warn,C10210,recovered from 2026-10-31 snapshot
+address_regression,warn,C10476,recovered from 2026-10-31 snapshot
+address_regression,warn,C10637,recovered from 2026-10-31 snapshot
+address_regression,warn,C10868,recovered from 2026-10-31 snapshot
+crm_duplicate_companies,warn,C10231,"Ashford Welding LLC: CRM 7700132, 7700133"
+crm_duplicate_companies,warn,C10420,"Harbor Point Hydraulics Co.: CRM 7700158, 7700159"
+crm_duplicate_companies,warn,C10539,"Pioneer Assembly Inc.: CRM 7700175, 7700176"
+crm_erp_id_not_found,warn,7700109,Larkspur Machining LLC has ERP ID C10059
+crm_erp_id_not_found,warn,7700199,Oakmont Machining Inc. has ERP ID C10703
+deal_amount_mismatch,warn,990022,deal $20656.36 vs order 104420 $16525.09
+deal_amount_mismatch,warn,990027,deal $13761.95 vs order 104446 $16190.53
+deal_amount_mismatch,warn,990080,deal $10407.72 vs order 105622 $12244.38
+deal_amount_mismatch,warn,990084,deal $7795.82 vs order 105739 $9744.78
+deal_amount_mismatch,warn,990112,deal $7410.39 vs order 106426 $8718.10
+duplicate_order_lines,warn,104136-7,2 copies in export
+duplicate_order_lines,warn,104588-1,2 copies in export
+duplicate_order_lines,warn,104593-1,2 copies in export
+duplicate_order_lines,warn,104754-3,2 copies in export
+duplicate_order_lines,warn,105436-7,2 copies in export
+duplicate_order_lines,warn,105479-3,2 copies in export
+duplicate_order_lines,warn,105661-2,2 copies in export
+duplicate_order_lines,warn,105797-1,2 copies in export
+duplicate_order_lines,warn,105854-4,2 copies in export
+duplicate_order_lines,warn,106090-1,2 copies in export
+duplicate_order_lines,warn,106250-1,2 copies in export
+duplicate_order_lines,warn,106265-1,2 copies in export
+duplicate_order_lines,warn,106493-1,2 copies in export
+duplicate_order_lines,warn,106550-2,2 copies in export
+duplicate_order_lines,warn,106625-2,2 copies in export
+erp_customer_missing_in_crm,warn,C10133,"Glenwood Industries Corp., $9030.45 invoiced"
+erp_customer_missing_in_crm,warn,C10161,"Bramble Machining, $12473.38 invoiced"
+erp_customer_missing_in_crm,warn,C10266,"Driftwood Stamping, $12126.19 invoiced"
+erp_customer_missing_in_crm,warn,C10406,"Ashford Stamping Corp., $18382.67 invoiced"
+erp_customer_missing_in_crm,warn,C10504,"Twin Rivers Assembly Inc., $5586.48 invoiced"
+erp_customer_missing_in_crm,warn,C10952,"Juniper Welding Corp., $6078.72 invoiced"
+orphan_invoice_lines,warn,302653-1,"order 99000, $7264.50"
+orphan_invoice_lines,warn,302654-1,"order 99001, $20754.00"
+owner_rep_mismatch,warn,C10252,"ERP rep R01, CRM owner R03"
+owner_rep_mismatch,warn,C10315,"ERP rep R03, CRM owner R02"
+owner_rep_mismatch,warn,C10637,"ERP rep R04, CRM owner R01"
+owner_rep_mismatch,warn,C10805,"ERP rep R06, CRM owner R04"
+owner_rep_mismatch,warn,C10931,"ERP rep R03, CRM owner R05"
+unmapped_rep_code,warn,C10000,rep code R07
+unmapped_rep_code,warn,C10007,rep code R07
+unmapped_rep_code,warn,C10014,rep code R07
+won_deal_without_order,warn,990127,"Ironbridge Industries LLC - Project, $36662.42, closed 2026-09-16"
+won_deal_without_order,warn,990128,"Bramble Plastics LLC - Project, $8199.55, closed 2026-04-13"
+won_deal_without_order,warn,990129,"Granite Precision LLC - Project, $23927.08, closed 2026-04-28"
+won_deal_without_order,warn,990130,"Copperline Plastics Co. - Project, $15679.64, closed 2026-04-05"

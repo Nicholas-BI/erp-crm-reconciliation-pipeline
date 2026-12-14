@@ -1,0 +1,141 @@
+CustNum,CustID,Name,Address1,City,State,Zip,SalesRepCode,TermsCode,CreatedDate
+1001,C10000,Maple Valley Assembly Inc.,4319 Mill St,Buffalo,NY,42283,R07,NET30,2018-05-15
+1002,C10007,Westfield Machining Inc.,318 Progress Dr,Mentor,OH,40899,R07,NET45,2024-03-15
+1003,C10014,Kingsley Tool & Die Inc.,378 Mill St,Elyria,OH,44691,R07,NET30,2021-09-15
+1004,C10021,Redstone Fabrication Co.,1993 Enterprise Blvd,Rockford,IL,47495,R03,2%10NET30,2024-11-15
+1005,C10028,Larkspur Industries Inc.,6335 Enterprise Blvd,Toledo,OH,44056,R06,NET30,2019-08-07
+1006,C10035,Hollister Controls Corp.,3073 Mill St,Canton,OH,45541,R02,NET30,2019-04-29
+1007,C10042,Ironbridge Industries LLC,8837 Canal St,Grand Rapids,MI,40403,HOUSE,2%10NET30,2019-12-12
+1008,C10049,Cascade Tool & Die Inc.,980 Commerce Dr,Buffalo,NY,40890,R02,NET30,2018-04-17
+1009,C10056,Larkspur Machining LLC,7120 Harvard Ave,Canton,OH,47599,R04,NET30,2024-09-09
+1010,C10063,Summit Metal Works LLC,5264 Factory Rd,Flint,MI,41379,R01,NET45,2022-09-06
+1011,C10070,Ashford Castings LLC,4622 Factory Rd,Grand Rapids,MI,48091,R02,NET30,2023-01-20
+1012,C10077,Larkspur Metal Works LLC,1215 Industrial Pkwy,Mansfield,OH,43281,R04,NET30,2022-04-01
+1013,C10084,Ironbridge Controls LLC,9426 Technology Way,Elkhart,IN,42377,R05,NET45,2020-07-30
+1014,C10091,Oakmont Fabrication LLC,6096 Factory Rd,Rockford,IL,40877,R03,2%10NET30,2023-09-08
+1015,C10098,Fairhaven Machining Inc.,5982 Enterprise Blvd,Mentor,OH,43039,R04,NET45,2022-03-16
+1016,C10105,Harbor Point Machining Inc.,5874 Enterprise Blvd,Erie,PA,41461,R02,NET30,2016-12-03
+1017,C10112,Harbor Point Tool & Die,2103 Canal St,Grand Rapids,MI,49258,R03,NET45,2021-05-05
+1018,C10119,Cedar Ridge Stamping Inc.,1934 Mill St,Youngstown,OH,49358,R01,2%10NET30,2023-05-13
+1019,C10126,Kingsley Controls Corp.,6783 Enterprise Blvd,Toledo,OH,47429,R05,NET30,2021-06-02
+1020,C10133,Glenwood Industries Corp.,2111 Commerce Dr,Youngstown,OH,43007,R04,NET45,2017-01-11
+1021,C10140,Ironbridge Stamping,6607 Technology Way,Louisville,KY,40892,R03,NET30,2017-05-20
+1022,C10147,Granite Industries Corp.,5660 Enterprise Blvd,Buffalo,NY,48605,HOUSE,NET45,2023-07-22
+1023,C10154,Granite Metal Works,4850 Enterprise Blvd,Toledo,OH,46126,R01,NET30,2024-11-19
+1024,C10161,Bramble Machining,5468 Technology Way,Elyria,OH,45488,R06,NET30,2021-01-16
+1025,C10168,Westfield Hydraulics LLC,9782 Factory Rd,Canton,OH,47458,R03,NET30,2022-12-30
+1026,C10175,Kingsley Castings Inc.,3740 Industrial Pkwy,Erie,PA,43442,R06,NET30,2022-09-03
+1027,C10182,Granite Precision Inc.,6005 Industrial Pkwy,Rockford,IL,42901,R03,NET30,2017-06-06
+1028,C10189,Harbor Point Precision LLC,2005 Industrial Pkwy,Pittsburgh,PA,44136,R04,2%10NET30,2022-12-24
+1029,C10196,Bramble Assembly Inc.,9607 Railroad Ave,Mentor,OH,40555,R02,NET45,2018-10-09
+1030,C10203,Ironbridge Manufacturing Co.,474 Progress Dr,Fort Wayne,IN,45897,R01,2%10NET30,2020-12-24
+1031,C10210,Twin Rivers Precision Corp.,,,KY,,R04,NET30,2018-07-14
+1032,C10217,Copperline Plastics Co.,3343 Harvard Ave,Akron,OH,49159,R01,2%10NET30,2017-02-12
+1033,C10224,Cedar Ridge Castings,3045 Enterprise Blvd,Elyria,OH,43643,R04,NET30,2017-01-17
+1034,C10231,Ashford Welding LLC,3932 Mill St,Erie,PA,48297,R04,NET45,2024-02-04
+1035,C10238,Ashford Fabrication,701 Canal St,Fort Wayne,IN,42259,R04,NET45,2020-12-06
+1036,C10245,Harbor Point Plastics Corp.,3468 Canal St,Rockford,IL,42344,R01,2%10NET30,2020-02-22
+1037,C10252,Eastgate Castings Inc.,9691 Commerce Dr,Grand Rapids,MI,41813,R01,NET45,2020-10-13
+1038,C10259,Prairie Electric Co.,7642 Railroad Ave,Mansfield,OH,45934,R05,NET30,2024-08-06
+1039,C10266,Driftwood Stamping,4813 Progress Dr,Fort Wayne,IN,46353,R01,NET30,2017-08-07
+1040,C10273,Glenwood Machining Inc.,1469 Commerce Dr,Grand Rapids,MI,43507,R02,NET30,2020-06-23
+1041,C10280,Cascade Assembly Inc.,5063 Mill St,Flint,MI,49214,R06,2%10NET30,2020-08-03
+1042,C10287,Eastgate Fabrication Inc.,3159 Mill St,Fort Wayne,IN,49515,R06,2%10NET30,2023-11-26
+1043,C10294,Pioneer Welding Co.,7831 Progress Dr,Elkhart,IN,44876,R06,NET30,2021-03-25
+1044,C10301,Bramble Tool & Die Co.,4651 Canal St,Youngstown,OH,46585,R06,NET30,2022-11-11
+1045,C10308,Bramble Plastics LLC,8379 Mill St,Fort Wayne,IN,46961,R03,NET30,2021-07-31
+1046,C10315,Cascade Welding Inc.,4106 Factory Rd,Louisville,KY,40123,R03,NET30,2024-04-04
+1047,C10322,Harbor Point Welding Co.,3238 Commerce Dr,Flint,MI,45228,R02,NET30,2019-07-15
+1048,C10329,Prairie Welding LLC,4296 Commerce Dr,Erie,PA,43673,R06,2%10NET30,2024-04-12
+1049,C10336,Pioneer Industries Inc.,5522 Commerce Dr,Waukesha,WI,43828,R03,NET30,2019-08-18
+1050,C10343,Blue Heron Metal Works LLC,1296 Progress Dr,Rockford,IL,46179,R06,NET30,2019-12-06
+1051,C10350,Twin Rivers Castings LLC,1827 Harvard Ave,Youngstown,OH,44112,R02,2%10NET30,2022-02-20
+1052,C10357,Eastgate Metal Works LLC,4541 Industrial Pkwy,Rockford,IL,45904,R01,2%10NET30,2018-02-27
+1053,C10364,Redstone Stamping Corp.,6363 Harvard Ave,Grand Rapids,MI,45560,R02,NET30,2023-02-22
+1054,C10371,Pioneer Manufacturing Co.,6092 Canal St,Mansfield,OH,41719,R04,NET45,2021-05-24
+1055,C10378,Ashford Assembly Inc.,3654 Commerce Dr,Fort Wayne,IN,48514,R02,NET45,2016-12-08
+1056,C10385,Hollister Assembly LLC,1249 Railroad Ave,Elyria,OH,49049,R04,NET30,2019-11-18
+1057,C10392,Copperline Precision LLC,1548 Commerce Dr,Buffalo,NY,48521,R06,NET45,2021-11-17
+1058,C10399,Eastgate Manufacturing Corp.,5085 Enterprise Blvd,Toledo,OH,43299,R06,NET45,2021-03-23
+1059,C10406,Ashford Stamping Corp.,6652 Canal St,Elkhart,IN,49676,R05,NET30,2017-09-08
+1060,C10413,Oakmont Castings Co.,5113 Progress Dr,Elyria,OH,49129,R06,NET45,2017-11-27
+1061,C10420,Harbor Point Hydraulics Co.,5981 Canal St,Rockford,IL,47992,R01,NET30,2020-07-11
+1062,C10427,Summit Hydraulics Inc.,3705 Industrial Pkwy,Youngstown,OH,46922,R02,2%10NET30,2024-03-23
+1063,C10434,Oakmont Plastics,1087 Industrial Pkwy,Louisville,KY,42356,R01,NET30,2020-08-01
+1064,C10441,Ironbridge Assembly Inc.,9111 Technology Way,Fort Wayne,IN,42303,R01,NET45,2018-09-07
+1065,C10448,Larkspur Assembly LLC,8965 Railroad Ave,Flint,MI,40564,R06,2%10NET30,2022-04-05
+1066,C10455,Eastgate Electric,832 Canal St,Youngstown,OH,42553,R06,NET30,2019-12-07
+1067,C10462,Harbor Point Fabrication,782 Factory Rd,Flint,MI,41401,R01,NET30,2022-12-04
+1068,C10469,Blue Heron Stamping Corp.,2257 Railroad Ave,Rockford,IL,42778,R05,2%10NET30,2022-01-31
+1069,C10476,Northgate Electric Inc.,,,OH,,R01,2%10NET30,2016-12-25
+1070,C10483,Northgate Metal Works Corp.,7111 Progress Dr,Elyria,OH,42575,R03,NET45,2017-03-12
+1071,C10490,Riverbend Metal Works Co.,9346 Factory Rd,Rockford,IL,49955,R02,2%10NET30,2020-04-16
+1072,C10497,Ashford Precision Co.,5090 Industrial Pkwy,Elkhart,IN,40083,R05,2%10NET30,2017-05-08
+1073,C10504,Twin Rivers Assembly Inc.,6544 Harvard Ave,Youngstown,OH,47479,R01,2%10NET30,2019-06-30
+1074,C10511,Pioneer Metal Works LLC,6401 Enterprise Blvd,Waukesha,WI,40325,R01,NET45,2022-12-16
+1075,C10518,Copperline Electric Co.,6593 Commerce Dr,Buffalo,NY,44897,R04,NET30,2023-11-10
+1076,C10525,Larkspur Manufacturing Inc.,8388 Harvard Ave,Grand Rapids,MI,42704,R02,NET45,2021-11-21
+1077,C10532,Summit Welding LLC,2815 Commerce Dr,Mansfield,OH,43754,R02,2%10NET30,2020-05-01
+1078,C10539,Pioneer Assembly Inc.,8699 Progress Dr,Buffalo,NY,49980,R02,2%10NET30,2020-04-09
+1079,C10546,Cascade Fabrication Co.,6858 Factory Rd,Flint,MI,40746,R04,2%10NET30,2023-08-04
+1080,C10553,Redstone Plastics Corp.,2699 Harvard Ave,Erie,PA,45003,R04,NET45,2017-10-26
+1081,C10560,Driftwood Controls Co.,6129 Canal St,Pittsburgh,PA,45702,R04,NET45,2018-08-03
+1082,C10567,Lakeshore Industries,8868 Commerce Dr,Dayton,OH,42248,R04,NET45,2021-08-28
+1083,C10574,Harbor Point Industries,9618 Harvard Ave,Elyria,OH,41141,R01,2%10NET30,2017-05-20
+1084,C10581,Eastgate Stamping Co.,7462 Technology Way,Waukesha,WI,41525,R01,2%10NET30,2017-06-27
+1085,C10588,Eastgate Controls Inc.,466 Commerce Dr,Youngstown,OH,48920,R04,NET45,2022-02-03
+1086,C10595,Prairie Plastics,2910 Factory Rd,Pittsburgh,PA,45773,R03,NET30,2020-04-17
+1087,C10602,Silver Creek Plastics Co.,2998 Canal St,Grand Rapids,MI,40031,R06,2%10NET30,2024-10-19
+1088,C10609,Kingsley Plastics Inc.,6169 Industrial Pkwy,Grand Rapids,MI,46385,R06,NET45,2024-04-20
+1089,C10616,Fairhaven Stamping LLC,1472 Harvard Ave,Erie,PA,43684,R04,2%10NET30,2019-12-08
+1090,C10623,Granite Manufacturing Inc.,4004 Factory Rd,Flint,MI,41437,R03,2%10NET30,2024-03-31
+1091,C10630,Harbor Point Electric LLC,9152 Commerce Dr,Fort Wayne,IN,45850,R02,NET30,2021-02-12
+1092,C10637,Silver Creek Welding Inc.,,,OH,,R04,NET30,2020-11-08
+1093,C10644,Blue Heron Controls LLC,5486 Factory Rd,Canton,OH,45139,R06,2%10NET30,2021-05-09
+1094,C10651,Cascade Precision Co.,1009 Commerce Dr,Toledo,OH,49929,R03,2%10NET30,2023-12-13
+1095,C10658,Bramble Stamping Co.,3434 Factory Rd,Elyria,OH,42934,R04,NET30,2017-12-18
+1096,C10665,Prairie Stamping Corp.,7315 Progress Dr,Canton,OH,45671,R02,2%10NET30,2023-02-17
+1097,C10672,Blue Heron Plastics Inc.,9766 Factory Rd,Erie,PA,44616,R04,NET30,2020-10-10
+1098,C10679,Northgate Controls LLC,2813 Industrial Pkwy,Canton,OH,43387,R03,NET30,2021-04-06
+1099,C10686,Ashford Hydraulics Inc.,272 Industrial Pkwy,Louisville,KY,41544,R04,2%10NET30,2017-11-29
+1100,C10693,Cedar Ridge Metal Works,8650 Railroad Ave,Akron,OH,41055,R05,NET30,2020-12-18
+1101,C10700,Oakmont Machining Inc.,4357 Mill St,Akron,OH,46749,R06,NET45,2024-07-12
+1102,C10707,Riverbend Stamping Corp.,2965 Canal St,Buffalo,NY,40883,R02,NET30,2020-02-14
+1103,C10714,Summit Tool & Die Inc.,5362 Progress Dr,Fort Wayne,IN,43849,R06,2%10NET30,2023-05-06
+1104,C10721,Silver Creek Controls,1308 Technology Way,Rockford,IL,44723,R03,NET30,2023-07-10
+1105,C10728,Hollister Castings Inc.,6536 Technology Way,Erie,PA,41466,R03,NET30,2018-02-08
+1106,C10735,Hollister Fabrication,2154 Harvard Ave,Mansfield,OH,46328,R03,2%10NET30,2023-07-12
+1107,C10742,Eastgate Industries LLC,109 Factory Rd,Canton,OH,46792,R06,NET30,2024-07-21
+1108,C10749,Pioneer Controls,419 Railroad Ave,Pittsburgh,PA,43095,R01,2%10NET30,2022-10-03
+1109,C10756,Pioneer Precision LLC,3413 Progress Dr,Akron,OH,46992,R06,NET30,2021-03-26
+1110,C10763,Keystone Machining LLC,8446 Harvard Ave,Dayton,OH,46079,R05,NET30,2020-08-04
+1111,C10770,Riverbend Industries,7726 Canal St,Toledo,OH,44777,R01,2%10NET30,2020-08-03
+1112,C10777,Bramble Controls LLC,9508 Enterprise Blvd,Buffalo,NY,41134,R05,NET30,2021-11-11
+1113,C10784,Glenwood Hydraulics Corp.,843 Progress Dr,Mentor,OH,44802,R06,NET30,2023-05-03
+1114,C10791,Westfield Welding Corp.,9342 Harvard Ave,Grand Rapids,MI,44263,R05,NET45,2024-11-29
+1115,C10798,Cedar Ridge Hydraulics Inc.,335 Railroad Ave,Toledo,OH,49984,R01,NET30,2017-05-01
+1116,C10805,Copperline Tool & Die LLC,3747 Progress Dr,Elkhart,IN,48781,R06,NET30,2020-04-12
+1117,C10812,Kingsley Fabrication LLC,101 Factory Rd,Louisville,KY,46925,R05,2%10NET30,2022-12-23
+1118,C10819,Riverbend Electric,2824 Railroad Ave,Akron,OH,43118,R06,NET30,2020-01-24
+1119,C10826,Copperline Fabrication LLC,8010 Industrial Pkwy,Canton,OH,49708,R06,NET30,2024-08-09
+1120,C10833,Fairhaven Controls,529 Enterprise Blvd,Grand Rapids,MI,46285,R05,NET45,2017-01-22
+1121,C10840,Redstone Controls Inc.,3933 Progress Dr,Mansfield,OH,44077,R02,NET30,2021-11-13
+1122,C10847,Summit Plastics LLC,7502 Railroad Ave,Louisville,KY,44335,R01,NET30,2024-09-23
+1123,C10854,Keystone Welding Co.,5294 Mill St,Dayton,OH,42204,R05,NET30,2017-12-12
+1124,C10861,Fairhaven Precision Inc.,9753 Commerce Dr,Toledo,OH,42643,R01,NET45,2022-07-20
+1125,C10868,Fairhaven Assembly LLC,,,MI,,R02,2%10NET30,2023-06-13
+1126,C10875,Ashford Tool & Die Inc.,4761 Factory Rd,Flint,MI,46165,R02,NET45,2019-07-19
+1127,C10882,Pioneer Machining Inc.,4263 Canal St,Elyria,OH,45401,R05,2%10NET30,2018-09-29
+1128,C10889,Maple Valley Precision,6050 Mill St,Toledo,OH,40305,R03,NET30,2020-03-10
+1129,C10896,Keystone Manufacturing Corp.,7243 Industrial Pkwy,Grand Rapids,MI,49669,HOUSE,2%10NET30,2021-07-24
+1130,C10903,Blue Heron Fabrication LLC,4903 Progress Dr,Youngstown,OH,47380,R05,NET45,2024-07-22
+1131,C10910,Blue Heron Castings Inc.,2793 Industrial Pkwy,Akron,OH,43942,R04,2%10NET30,2018-07-12
+1132,C10917,Oakmont Welding LLC,9540 Enterprise Blvd,Mansfield,OH,41584,R06,NET30,2021-05-20
+1133,C10924,Ironbridge Fabrication LLC,9366 Mill St,Rockford,IL,43354,R01,NET30,2020-07-30
+1134,C10931,Blue Heron Machining LLC,6653 Progress Dr,Elkhart,IN,40671,R03,NET30,2024-02-24
+1135,C10938,Granite Machining LLC,9720 Factory Rd,Pittsburgh,PA,45004,R01,NET45,2017-05-22
+1136,C10945,Bramble Hydraulics,5201 Harvard Ave,Elkhart,IN,48603,R02,NET30,2022-08-07
+1137,C10952,Juniper Welding Corp.,4265 Technology Way,Mansfield,OH,45189,R02,2%10NET30,2026-11-04
+1138,C10959,Silver Creek Industries Co.,5284 Canal St,Erie,PA,49449,R06,NET45,2026-11-08
+1139,C10966,Granite Tool & Die Inc.,2800 Progress Dr,Mentor,OH,44391,R04,NET30,2026-11-16
+1140,C10973,Ironbridge Machining LLC,5547 Commerce Dr,Toledo,OH,45884,R05,2%10NET30,2026-11-11

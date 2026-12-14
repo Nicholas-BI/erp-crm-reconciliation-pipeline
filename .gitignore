@@ -1,0 +1,4 @@
+data/warehouse.duckdb*
+output/marts/*.parquet
+__pycache__/
+.pytest_cache/

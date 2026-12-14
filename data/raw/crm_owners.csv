@@ -1,0 +1,8 @@
+owner_id,first_name,last_name,email,erp_rep_code,active
+51000,Dana,Whitfield,dana.whitfield@ridgelinesupply.example,R01,true
+51001,Marcus,Okafor,marcus.okafor@ridgelinesupply.example,R02,true
+51002,Priya,Raman,priya.raman@ridgelinesupply.example,R03,true
+51003,Tom,Bielski,tom.bielski@ridgelinesupply.example,R04,true
+51004,Alicia,Moreno,alicia.moreno@ridgelinesupply.example,R05,true
+51005,Grant,Hollis,grant.hollis@ridgelinesupply.example,R06,true
+51099,House,Account,sales@ridgelinesupply.example,HOUSE,true

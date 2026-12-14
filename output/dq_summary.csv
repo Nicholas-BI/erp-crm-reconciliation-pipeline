@@ -1,0 +1,17 @@
+check_name,severity,failures,description
+mart_tieouts,error,0,Marts add back to the fact table they came from (no rows lost or double counted).
+primary_keys_unique,error,0,Every cleaned table is unique on its key.
+unparsed_values,error,0,"Dates, states and part references that the clean layer couldn't resolve."
+address_regression,warn,4,Customers whose address was present in an earlier snapshot but blank in the latest extract.
+crm_duplicate_companies,warn,3,ERP customers that more than one CRM company record points to.
+crm_erp_id_not_found,warn,2,CRM companies with an ERP customer ID that doesn't exist in the ERP.
+deal_amount_mismatch,warn,5,Closed-won deals whose amount differs from the linked ERP order total by more than 5%.
+duplicate_order_lines,warn,15,Order lines that appear more than once in the ERP export (removed in the clean layer).
+erp_customer_missing_in_crm,warn,6,"ERP customers with invoiced sales and no CRM company, excluding house accounts."
+orphan_invoice_lines,warn,2,"Invoice lines whose order doesn't exist in the ERP. Quarantined, not counted in sales."
+owner_rep_mismatch,warn,5,The CRM company owner isn't the sales rep on the ERP customer (commission attribution risk).
+unmapped_rep_code,warn,3,ERP customers assigned to a rep code that has no CRM owner (commission held).
+won_deal_without_order,warn,4,Deals marked closed-won more than 14 days ago with no ERP order found.
+crm_matched_by_name,info,6,"CRM companies with a blank ERP ID, matched on exact cleaned name and state. Add the ID in the CRM."
+crm_matched_fuzzy,info,2,"CRM companies matched on a near-identical name. Confirm, then add the ERP ID in the CRM."
+deal_matched_without_ref,info,8,"Won deals with no order number, linked to an order by customer, amount and date."

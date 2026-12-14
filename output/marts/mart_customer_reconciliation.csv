@@ -1,0 +1,166 @@
+record_key,erp_cust_id,erp_name,crm_company_ids,crm_name,match_method,match_score,erp_rep_code,erp_rep,crm_owner_rep_code,crm_owner,revenue_ltm,won_deals_ltm,status,issues
+C10616,C10616,Fairhaven Stamping LLC,7700187,Fairhaven Stamping LLC,name_state,1.0,R04,Tom Bielski,R04,Tom Bielski,32818.21,11073.59,"Matched, fix CRM ERP ID",CRM ERP ID blank
+C10420,C10420,Harbor Point Hydraulics Co.,"7700158, 7700159",Harbor Point Hydraulics,erp_id,1.0,R01,Dana Whitfield,R01,Dana Whitfield,26100.68,0.00,CRM duplicate,2 CRM records
+C10392,C10392,Copperline Precision LLC,7700155,Copperline recision,fuzzy_name,0.99,R06,Grant Hollis,R06,Grant Hollis,25590.22,9152.93,"Matched, fix CRM ERP ID",CRM ERP ID blank
+C10623,C10623,Granite Manufacturing Inc.,7700188,"GRANITE MANUFACTURING, INC",name_state,1.0,R03,Priya Raman,R03,Priya Raman,24456.51,12104.96,"Matched, fix CRM ERP ID",CRM ERP ID blank
+C10364,C10364,Redstone Stamping Corp.,7700151,REDSTONE STAMPING,name_state,1.0,R02,Marcus Okafor,R02,Marcus Okafor,24273.34,0.00,"Matched, fix CRM ERP ID",CRM ERP ID blank
+C10070,C10070,Ashford Castings LLC,7700111,Ashford Cstings,fuzzy_name,0.987,R02,Marcus Okafor,R02,Marcus Okafor,23021.83,0.00,"Matched, fix CRM ERP ID",CRM ERP ID blank
+C10700,C10700,Oakmont Machining Inc.,7700199,Oakmont Machining Inc.,name_state,1.0,R06,Grant Hollis,R06,Grant Hollis,15665.31,0.00,"Matched, fix CRM ERP ID",CRM ERP ID points to no customer
+C10917,C10917,Oakmont Welding LLC,7700230,Oakmont Welding LLC,name_state,1.0,R06,Grant Hollis,R06,Grant Hollis,10365.62,0.00,"Matched, fix CRM ERP ID",CRM ERP ID blank
+C10056,C10056,Larkspur Machining LLC,7700109,Larkspur Machining LLC,name_state,1.0,R04,Tom Bielski,R04,Tom Bielski,10096.20,0.00,"Matched, fix CRM ERP ID",CRM ERP ID points to no customer
+C10371,C10371,Pioneer Manufacturing Co.,7700152,Pioneer Manufacturing LLC,name_state,1.0,R04,Tom Bielski,R04,Tom Bielski,8732.83,0.00,"Matched, fix CRM ERP ID",CRM ERP ID blank
+C10406,C10406,Ashford Stamping Corp.,,,none,,R05,Alicia Moreno,,,6500.82,0.00,ERP only,buying customer missing from CRM
+C10539,C10539,Pioneer Assembly Inc.,"7700175, 7700176",Pioneer Assembly,erp_id,1.0,R02,Marcus Okafor,R02,Marcus Okafor,6434.22,0.00,CRM duplicate,2 CRM records
+C10952,C10952,Juniper Welding Corp.,,,none,,R02,Marcus Okafor,,,6078.72,0.00,ERP only,buying customer missing from CRM
+C10266,C10266,Driftwood Stamping,,,none,,R01,Dana Whitfield,,,5922.29,0.00,ERP only,buying customer missing from CRM
+C10231,C10231,Ashford Welding LLC,"7700132, 7700133",Ashford Welding Company,erp_id,1.0,R04,Tom Bielski,R04,Tom Bielski,5676.39,0.00,CRM duplicate,2 CRM records
+C10133,C10133,Glenwood Industries Corp.,,,none,,R04,Tom Bielski,,,5111.05,0.00,ERP only,buying customer missing from CRM
+C10574,C10574,Harbor Point Industries,7700181,HARBOR POINT INDUSTRIES,name_state,1.0,R01,Dana Whitfield,R01,Dana Whitfield,4506.00,0.00,"Matched, fix CRM ERP ID",CRM ERP ID blank
+C10504,C10504,Twin Rivers Assembly Inc.,,,none,,R01,Dana Whitfield,,,4259.97,0.00,ERP only,buying customer missing from CRM
+C10161,C10161,Bramble Machining,,,none,,R06,Grant Hollis,,,3504.12,0.00,ERP only,buying customer missing from CRM
+CRM-7700248,,,7700248,Summit Assembly,none,,,,R06,Grant Hollis,0.00,0.00,CRM only,prospect (opportunity)
+CRM-7700262,,,7700262,Copperline Industries Inc.,none,,,,R02,Marcus Okafor,0.00,0.00,CRM only,prospect (lead)
+CRM-7700241,,,7700241,Oakmont Hydraulics LLC,none,,,,R03,Priya Raman,0.00,0.00,CRM only,prospect (lead)
+CRM-7700243,,,7700243,Eastgate Assembly LLC,none,,,,R04,Tom Bielski,0.00,0.00,CRM only,prospect (lead)
+CRM-7700249,,,7700249,Eastgate Precision Corp.,none,,,,R01,Dana Whitfield,0.00,0.00,CRM only,prospect (lead)
+CRM-7700250,,,7700250,Ashford Manufacturing Inc.,none,,,,R06,Grant Hollis,0.00,0.00,CRM only,prospect (opportunity)
+CRM-7700256,,,7700256,Summit Stamping LLC,none,,,,R06,Grant Hollis,0.00,0.00,CRM only,prospect (lead)
+CRM-7700261,,,7700261,Driftwood Precision Inc.,none,,,,R05,Alicia Moreno,0.00,0.00,CRM only,prospect (opportunity)
+CRM-7700252,,,7700252,Silver Creek Castings,none,,,,R03,Priya Raman,0.00,0.00,CRM only,prospect (opportunity)
+CRM-7700239,,,7700239,Kingsley Metal Works Co.,none,,,,R01,Dana Whitfield,0.00,0.00,CRM only,prospect (lead)
+CRM-7700253,,,7700253,Blue Heron Assembly Inc.,none,,,,R04,Tom Bielski,0.00,0.00,CRM only,prospect (lead)
+CRM-7700240,,,7700240,Keystone Stamping LLC,none,,,,R01,Dana Whitfield,0.00,0.00,CRM only,prospect (opportunity)
+CRM-7700242,,,7700242,Glenwood Stamping LLC,none,,,,R02,Marcus Okafor,0.00,0.00,CRM only,prospect (opportunity)
+CRM-7700244,,,7700244,Ashford Plastics LLC,none,,,,R02,Marcus Okafor,0.00,0.00,CRM only,prospect (lead)
+CRM-7700245,,,7700245,Summit Manufacturing LLC,none,,,,R05,Alicia Moreno,0.00,0.00,CRM only,prospect (opportunity)
+CRM-7700246,,,7700246,Westfield Castings Corp.,none,,,,R05,Alicia Moreno,0.00,0.00,CRM only,prospect (lead)
+CRM-7700251,,,7700251,Maple Valley Industries,none,,,,R05,Alicia Moreno,0.00,0.00,CRM only,prospect (opportunity)
+CRM-7700254,,,7700254,Juniper Plastics Co.,none,,,,R05,Alicia Moreno,0.00,0.00,CRM only,prospect (lead)
+CRM-7700260,,,7700260,Lakeshore Precision Inc.,none,,,,R06,Grant Hollis,0.00,0.00,CRM only,prospect (lead)
+CRM-7700259,,,7700259,Juniper Controls Inc.,none,,,,R06,Grant Hollis,0.00,0.00,CRM only,prospect (lead)
+CRM-7700238,,,7700238,Twin Rivers Plastics Co.,none,,,,R05,Alicia Moreno,0.00,0.00,CRM only,prospect (lead)
+CRM-7700247,,,7700247,Granite Electric LLC,none,,,,R02,Marcus Okafor,0.00,0.00,CRM only,prospect (lead)
+CRM-7700255,,,7700255,Ironbridge Castings,none,,,,R05,Alicia Moreno,0.00,0.00,CRM only,prospect (opportunity)
+CRM-7700257,,,7700257,Redstone Welding,none,,,,R05,Alicia Moreno,0.00,0.00,CRM only,prospect (opportunity)
+CRM-7700258,,,7700258,Bramble Welding Inc.,none,,,,R05,Alicia Moreno,0.00,0.00,CRM only,prospect (lead)
+C10798,C10798,Cedar Ridge Hydraulics Inc.,7700213,"CEDAR RIDGE HYDRAULICS, INC",erp_id,1.0,R01,Dana Whitfield,R01,Dana Whitfield,238033.53,124224.97,Matched,""
+C10462,C10462,Harbor Point Fabrication,7700165,Harbor Point Fabrication,erp_id,1.0,R01,Dana Whitfield,R01,Dana Whitfield,141944.59,53262.91,Matched,""
+C10588,C10588,Eastgate Controls Inc.,7700183,Eastgate Controls,erp_id,1.0,R04,Tom Bielski,R04,Tom Bielski,122928.80,27185.99,Matched,""
+C10399,C10399,Eastgate Manufacturing Corp.,7700156,Eastgate Manufacturing Corp.,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,69978.73,52193.65,Matched,""
+C10154,C10154,Granite Metal Works,7700122,Granite Metal Works,erp_id,1.0,R01,Dana Whitfield,R01,Dana Whitfield,68971.24,17776.45,Matched,""
+C10077,C10077,Larkspur Metal Works LLC,7700112,Larkspur Metal Works Company,erp_id,1.0,R04,Tom Bielski,R04,Tom Bielski,62425.57,18114.46,Matched,""
+C10714,C10714,Summit Tool & Die Inc.,7700201,Summit Tool and Die Company,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,57786.79,45306.74,Matched,""
+C10882,C10882,Pioneer Machining Inc.,7700225,Pioneer Machining,erp_id,1.0,R05,Alicia Moreno,R05,Alicia Moreno,51711.72,30299.07,Matched,""
+C10112,C10112,Harbor Point Tool & Die,7700117,Harbor Point Tool & Die,erp_id,1.0,R03,Priya Raman,R03,Priya Raman,51226.21,26513.50,Matched,""
+C10826,C10826,Copperline Fabrication LLC,7700217,Copperline Fabrication,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,49179.06,29034.52,Matched,""
+C10805,C10805,Copperline Tool & Die LLC,7700214,Copperline Tool & Die LLC,erp_id,1.0,R06,Grant Hollis,R04,Tom Bielski,45004.71,34216.52,Matched,CRM owner differs from ERP rep
+C10560,C10560,Driftwood Controls Co.,7700179,Driftwood Controls Co.,erp_id,1.0,R04,Tom Bielski,R04,Tom Bielski,44238.04,38696.91,Matched,""
+C10770,C10770,Riverbend Industries,7700209,Riverbend Industries,erp_id,1.0,R01,Dana Whitfield,R01,Dana Whitfield,42678.00,26384.55,Matched,""
+C10469,C10469,Blue Heron Stamping Corp.,7700166,Blue Heron Stamping Corp.,erp_id,1.0,R05,Alicia Moreno,R05,Alicia Moreno,42263.69,20789.86,Matched,""
+C10441,C10441,Ironbridge Assembly Inc.,7700162,Ironbridge Assembly,erp_id,1.0,R01,Dana Whitfield,R01,Dana Whitfield,41402.16,16216.63,Matched,""
+C10028,C10028,Larkspur Industries Inc.,7700105,Larkspur Industries Inc.,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,38633.42,30603.06,Matched,""
+C10301,C10301,Bramble Tool & Die Co.,7700142,Bramble Tool & Die Co.,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,37726.53,10885.08,Matched,""
+C10749,C10749,Pioneer Controls,7700206,Pioneer Controls Company,erp_id,1.0,R01,Dana Whitfield,R01,Dana Whitfield,35387.56,21766.90,Matched,""
+C10868,C10868,Fairhaven Assembly LLC,7700223,FAIRHAVEN ASSEMBLY,erp_id,1.0,R02,Marcus Okafor,R02,Marcus Okafor,35160.71,9659.11,Matched,address blank in latest extract (recovered)
+C10819,C10819,Riverbend Electric,7700216,Riverbend Electric,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,34954.88,16038.95,Matched,""
+C10686,C10686,Ashford Hydraulics Inc.,7700197,Ashford Hydraulics Inc.,erp_id,1.0,R04,Tom Bielski,R04,Tom Bielski,33959.32,9600.29,Matched,""
+C10294,C10294,Pioneer Welding Co.,7700141,Pioneer Welding Co.,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,31619.29,15969.55,Matched,""
+C10287,C10287,Eastgate Fabrication Inc.,7700140,Eastgate Fabrication,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,28435.65,0.00,Matched,""
+C10497,C10497,Ashford Precision Co.,7700170,Ashford Precision Co.,erp_id,1.0,R05,Alicia Moreno,R05,Alicia Moreno,28423.42,0.00,Matched,""
+C10203,C10203,Ironbridge Manufacturing Co.,7700128,Ironbridge Manufacturing Co.,erp_id,1.0,R01,Dana Whitfield,R01,Dana Whitfield,26342.23,22344.00,Matched,""
+C10735,C10735,Hollister Fabrication,7700204,HOLLISTER FABRICATION,erp_id,1.0,R03,Priya Raman,R03,Priya Raman,25574.28,10415.20,Matched,""
+C10434,C10434,Oakmont Plastics,7700161,Oakmont Plastics,erp_id,1.0,R01,Dana Whitfield,R01,Dana Whitfield,25116.36,12346.84,Matched,""
+C10532,C10532,Summit Welding LLC,7700174,Summit Welding LLC,erp_id,1.0,R02,Marcus Okafor,R02,Marcus Okafor,24974.37,9774.73,Matched,""
+C10378,C10378,Ashford Assembly Inc.,7700153,"ASHFORD ASSEMBLY, INC",erp_id,1.0,R02,Marcus Okafor,R02,Marcus Okafor,24381.62,0.00,Matched,""
+C10357,C10357,Eastgate Metal Works LLC,7700150,Eastgate Metal Works Company,erp_id,1.0,R01,Dana Whitfield,R01,Dana Whitfield,23652.13,7795.82,Matched,""
+C10945,C10945,Bramble Hydraulics,7700234,Bramble Hydraulics,erp_id,1.0,R02,Marcus Okafor,R02,Marcus Okafor,23244.34,0.00,Matched,""
+C10007,C10007,Westfield Machining Inc.,7700102,"WESTFIELD MACHINING, INC",erp_id,1.0,R07,Unmapped rep R07,HOUSE,House Account,23182.91,0.00,Matched,ERP rep not in CRM roster
+C10329,C10329,Prairie Welding LLC,7700146,Prairie Welding LLC,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,23176.45,0.00,Matched,""
+C10168,C10168,Westfield Hydraulics LLC,7700123,WESTFIELD HYDRAULICS,erp_id,1.0,R03,Priya Raman,R03,Priya Raman,22944.54,12580.04,Matched,""
+C10336,C10336,Pioneer Industries Inc.,7700147,"PIONEER INDUSTRIES, INC",erp_id,1.0,R03,Priya Raman,R03,Priya Raman,22450.34,0.00,Matched,""
+C10812,C10812,Kingsley Fabrication LLC,7700215,Kingsley Fabrication Company,erp_id,1.0,R05,Alicia Moreno,R05,Alicia Moreno,22044.22,0.00,Matched,""
+C10637,C10637,Silver Creek Welding Inc.,7700190,Silver Creek Welding Inc.,erp_id,1.0,R04,Tom Bielski,R01,Dana Whitfield,20914.73,16352.19,Matched,CRM owner differs from ERP rep; address blank in latest extract (recovered)
+C10217,C10217,Copperline Plastics Co.,7700130,Copperline Plastics Co.,erp_id,1.0,R01,Dana Whitfield,R01,Dana Whitfield,19557.72,23679.01,Matched,""
+C10476,C10476,Northgate Electric Inc.,7700167,"NORTHGATE ELECTRIC, INC",erp_id,1.0,R01,Dana Whitfield,R01,Dana Whitfield,19442.91,8218.45,Matched,address blank in latest extract (recovered)
+C10140,C10140,Ironbridge Stamping,7700120,IRONBRIDGE STAMPING,erp_id,1.0,R03,Priya Raman,R03,Priya Raman,19396.74,10644.21,Matched,""
+C10728,C10728,Hollister Castings Inc.,7700203,Hollister Castings Inc.,erp_id,1.0,R03,Priya Raman,R03,Priya Raman,18972.49,0.00,Matched,""
+C10777,C10777,Bramble Controls LLC,7700210,Bramble Controls,erp_id,1.0,R05,Alicia Moreno,R05,Alicia Moreno,18932.22,0.00,Matched,""
+C10511,C10511,Pioneer Metal Works LLC,7700171,Pioneer Metal Works LLC,erp_id,1.0,R01,Dana Whitfield,R01,Dana Whitfield,18828.30,7673.14,Matched,""
+C10721,C10721,Silver Creek Controls,7700202,Silver Creek Controls,erp_id,1.0,R03,Priya Raman,R03,Priya Raman,18725.67,0.00,Matched,""
+C10343,C10343,Blue Heron Metal Works LLC,7700148,BLUE HERON METAL WORKS,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,17420.85,0.00,Matched,""
+C10014,C10014,Kingsley Tool & Die Inc.,7700103,Kingsley Tool & Die Inc.,erp_id,1.0,R07,Unmapped rep R07,HOUSE,House Account,16848.71,8951.21,Matched,ERP rep not in CRM roster
+C10000,C10000,Maple Valley Assembly Inc.,7700101,Maple Valley Assembly Inc,erp_id,1.0,R07,Unmapped rep R07,HOUSE,House Account,16838.54,8615.91,Matched,ERP rep not in CRM roster
+C10315,C10315,Cascade Welding Inc.,7700144,"CASCADE WELDING, INC",erp_id,1.0,R03,Priya Raman,R02,Marcus Okafor,16486.08,0.00,Matched,CRM owner differs from ERP rep
+C10385,C10385,Hollister Assembly LLC,7700154,Hollister Assembly LLC,erp_id,1.0,R04,Tom Bielski,R04,Tom Bielski,16463.64,0.00,Matched,""
+C10833,C10833,Fairhaven Controls,7700218,Fairhaven Controls LLC,erp_id,1.0,R05,Alicia Moreno,R05,Alicia Moreno,16416.41,0.00,Matched,""
+C10546,C10546,Cascade Fabrication Co.,7700177,Cascade Fabrication,erp_id,1.0,R04,Tom Bielski,R04,Tom Bielski,16191.09,12523.36,Matched,""
+C10455,C10455,Eastgate Electric,7700164,EASTGATE ELECTRIC,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,15375.41,0.00,Matched,""
+C10049,C10049,Cascade Tool & Die Inc.,7700108,"CASCADE TOOL & DIE, INC",erp_id,1.0,R02,Marcus Okafor,R02,Marcus Okafor,15361.75,0.00,Matched,""
+C10875,C10875,Ashford Tool & Die Inc.,7700224,Ashford Tool & Die Inc.,erp_id,1.0,R02,Marcus Okafor,R02,Marcus Okafor,15140.35,0.00,Matched,""
+C10126,C10126,Kingsley Controls Corp.,7700119,Kingsley Controls Corp.,erp_id,1.0,R05,Alicia Moreno,R05,Alicia Moreno,14828.42,0.00,Matched,""
+C10644,C10644,Blue Heron Controls LLC,7700191,BLUE HERON CONTROLS,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,14706.50,0.00,Matched,""
+C10609,C10609,Kingsley Plastics Inc.,7700186,Kingsley Plastics Inc.,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,14377.93,11669.34,Matched,""
+C10924,C10924,Ironbridge Fabrication LLC,7700231,Ironbridge Fabrication LLC,erp_id,1.0,R01,Dana Whitfield,R01,Dana Whitfield,14102.60,0.00,Matched,""
+C10098,C10098,Fairhaven Machining Inc.,7700115,Fairhaven Machining Inc.,erp_id,1.0,R04,Tom Bielski,R04,Tom Bielski,13467.17,0.00,Matched,""
+C10252,C10252,Eastgate Castings Inc.,7700136,Eastgate Castings,erp_id,1.0,R01,Dana Whitfield,R03,Priya Raman,13171.07,8051.10,Matched,CRM owner differs from ERP rep
+C10084,C10084,Ironbridge Controls LLC,7700113,Ironbridge Controls LLC,erp_id,1.0,R05,Alicia Moreno,R05,Alicia Moreno,12987.18,0.00,Matched,""
+C10665,C10665,Prairie Stamping Corp.,7700194,Prairie Stamping Corp.,erp_id,1.0,R02,Marcus Okafor,R02,Marcus Okafor,12875.53,0.00,Matched,""
+C10861,C10861,Fairhaven Precision Inc.,7700222,Fairhaven Precision Inc.,erp_id,1.0,R01,Dana Whitfield,R01,Dana Whitfield,12674.17,0.00,Matched,""
+C10259,C10259,Prairie Electric Co.,7700137,Prairie Electric Co.,erp_id,1.0,R05,Alicia Moreno,R05,Alicia Moreno,12571.95,0.00,Matched,""
+C10672,C10672,Blue Heron Plastics Inc.,7700195,Blue Heron Plastics Inc.,erp_id,1.0,R04,Tom Bielski,R04,Tom Bielski,12372.01,0.00,Matched,""
+C10889,C10889,Maple Valley Precision,7700226,Maple Valley Precision,erp_id,1.0,R03,Priya Raman,R03,Priya Raman,12280.18,0.00,Matched,""
+C10784,C10784,Glenwood Hydraulics Corp.,7700211,Glenwood Hydraulics LLC,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,11994.16,0.00,Matched,""
+C10119,C10119,Cedar Ridge Stamping Inc.,7700118,Cedar Ridge Stamping Inc,erp_id,1.0,R01,Dana Whitfield,R01,Dana Whitfield,11826.25,0.00,Matched,""
+C10602,C10602,Silver Creek Plastics Co.,7700185,SILVER CREEK PLASTICS,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,11735.48,0.00,Matched,""
+C10896,C10896,Keystone Manufacturing Corp.,7700227,Keystone Manufacturing,erp_id,1.0,HOUSE,House Account,HOUSE,House Account,11261.04,0.00,Matched,""
+C10595,C10595,Prairie Plastics,7700184,Prairie Plastics,erp_id,1.0,R03,Priya Raman,R03,Priya Raman,11194.48,0.00,Matched,""
+C10840,C10840,Redstone Controls Inc.,7700219,Redstone Controls,erp_id,1.0,R02,Marcus Okafor,R02,Marcus Okafor,11193.53,0.00,Matched,""
+C10210,C10210,Twin Rivers Precision Corp.,7700129,Twin Rivers Precision,erp_id,1.0,R04,Tom Bielski,R04,Tom Bielski,11190.36,9788.01,Matched,address blank in latest extract (recovered)
+C10175,C10175,Kingsley Castings Inc.,7700124,Kingsley Castings Inc.,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,11186.55,0.00,Matched,""
+C10742,C10742,Eastgate Industries LLC,7700205,Eastgate Industries Inc,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,11083.31,0.00,Matched,""
+C10707,C10707,Riverbend Stamping Corp.,7700200,Riverbend Stamping Corp.,erp_id,1.0,R02,Marcus Okafor,R02,Marcus Okafor,11029.75,0.00,Matched,""
+C10791,C10791,Westfield Welding Corp.,7700212,Westfield Welding Corp.,erp_id,1.0,R05,Alicia Moreno,R05,Alicia Moreno,10739.80,0.00,Matched,""
+C10931,C10931,Blue Heron Machining LLC,7700232,Blue Heron Machining LLC,erp_id,1.0,R03,Priya Raman,R05,Alicia Moreno,10608.85,0.00,Matched,CRM owner differs from ERP rep
+C10182,C10182,Granite Precision Inc.,7700125,Granite Precision LLC,erp_id,1.0,R03,Priya Raman,R03,Priya Raman,10413.21,23927.08,Matched,""
+C10322,C10322,Harbor Point Welding Co.,7700145,Harbor Point Welding Company,erp_id,1.0,R02,Marcus Okafor,R02,Marcus Okafor,10381.72,0.00,Matched,""
+C10042,C10042,Ironbridge Industries LLC,7700107,Ironbridge Industries LLC,erp_id,1.0,HOUSE,House Account,HOUSE,House Account,10167.02,36662.42,Matched,""
+C10063,C10063,Summit Metal Works LLC,7700110,SUMMIT METAL WORKS,erp_id,1.0,R01,Dana Whitfield,R01,Dana Whitfield,9956.47,0.00,Matched,""
+C10847,C10847,Summit Plastics LLC,7700220,Summit Plastics LLC,erp_id,1.0,R01,Dana Whitfield,R01,Dana Whitfield,9544.23,0.00,Matched,""
+C10035,C10035,Hollister Controls Corp.,7700106,Hollister Controls Company,erp_id,1.0,R02,Marcus Okafor,R02,Marcus Okafor,9204.15,0.00,Matched,""
+C10910,C10910,Blue Heron Castings Inc.,7700229,"BLUE HERON CASTINGS, INC",erp_id,1.0,R04,Tom Bielski,R04,Tom Bielski,9119.25,0.00,Matched,""
+C10224,C10224,Cedar Ridge Castings,7700131,Cedar Ridge Castings,erp_id,1.0,R04,Tom Bielski,R04,Tom Bielski,8601.26,0.00,Matched,""
+C10189,C10189,Harbor Point Precision LLC,7700126,Harbor Point Precision,erp_id,1.0,R04,Tom Bielski,R04,Tom Bielski,8464.41,0.00,Matched,""
+C10903,C10903,Blue Heron Fabrication LLC,7700228,Blue Heron Fabrication,erp_id,1.0,R05,Alicia Moreno,R05,Alicia Moreno,8092.34,0.00,Matched,""
+C10021,C10021,Redstone Fabrication Co.,7700104,REDSTONE FABRICATION,erp_id,1.0,R03,Priya Raman,R03,Priya Raman,8029.29,0.00,Matched,""
+C10518,C10518,Copperline Electric Co.,7700172,Copperline Electric Co.,erp_id,1.0,R04,Tom Bielski,R04,Tom Bielski,7543.02,0.00,Matched,""
+C10280,C10280,Cascade Assembly Inc.,7700139,Cascade Assembly,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,7404.10,0.00,Matched,""
+C10238,C10238,Ashford Fabrication,7700134,ASHFORD FABRICATION,erp_id,1.0,R04,Tom Bielski,R04,Tom Bielski,7191.75,0.00,Matched,""
+C10567,C10567,Lakeshore Industries,7700180,Lakeshore Industries,erp_id,1.0,R04,Tom Bielski,R04,Tom Bielski,7081.69,0.00,Matched,""
+C10756,C10756,Pioneer Precision LLC,7700207,Pioneer Precision LLC,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,6723.55,0.00,Matched,""
+C10693,C10693,Cedar Ridge Metal Works,7700198,Cedar Ridge Metal Works,erp_id,1.0,R05,Alicia Moreno,R05,Alicia Moreno,6609.33,0.00,Matched,""
+C10525,C10525,Larkspur Manufacturing Inc.,7700173,Larkspur Manufacturing Inc.,erp_id,1.0,R02,Marcus Okafor,R02,Marcus Okafor,6598.88,0.00,Matched,""
+C10105,C10105,Harbor Point Machining Inc.,7700116,Harbor Point Machining Inc.,erp_id,1.0,R02,Marcus Okafor,R02,Marcus Okafor,6452.28,0.00,Matched,""
+C10938,C10938,Granite Machining LLC,7700233,GRANITE MACHINING,erp_id,1.0,R01,Dana Whitfield,R01,Dana Whitfield,6443.16,0.00,Matched,""
+C10413,C10413,Oakmont Castings Co.,7700157,Oakmont Castings Co.,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,6198.70,0.00,Matched,""
+C10308,C10308,Bramble Plastics LLC,7700143,Bramble Plastics LLC,erp_id,1.0,R03,Priya Raman,R03,Priya Raman,6189.11,8199.55,Matched,""
+C10483,C10483,Northgate Metal Works Corp.,7700168,NORTHGATE METAL WORKS,erp_id,1.0,R03,Priya Raman,R03,Priya Raman,6171.04,0.00,Matched,""
+C10581,C10581,Eastgate Stamping Co.,7700182,Eastgate Stamping Co.,erp_id,1.0,R01,Dana Whitfield,R01,Dana Whitfield,6018.31,0.00,Matched,""
+C10350,C10350,Twin Rivers Castings LLC,7700149,Twin Rivers Castings,erp_id,1.0,R02,Marcus Okafor,R02,Marcus Okafor,5883.15,0.00,Matched,""
+C10763,C10763,Keystone Machining LLC,7700208,KEYSTONE MACHINING,erp_id,1.0,R05,Alicia Moreno,R05,Alicia Moreno,5425.19,0.00,Matched,""
+C10196,C10196,Bramble Assembly Inc.,7700127,Bramble Assembly Inc.,erp_id,1.0,R02,Marcus Okafor,R02,Marcus Okafor,5284.25,0.00,Matched,""
+C10245,C10245,Harbor Point Plastics Corp.,7700135,Harbor Point Plastics Corp.,erp_id,1.0,R01,Dana Whitfield,R01,Dana Whitfield,5239.80,0.00,Matched,""
+C10273,C10273,Glenwood Machining Inc.,7700138,Glenwood Machining Inc.,erp_id,1.0,R02,Marcus Okafor,R02,Marcus Okafor,5180.78,0.00,Matched,""
+C10553,C10553,Redstone Plastics Corp.,7700178,Redstone Plastics Inc,erp_id,1.0,R04,Tom Bielski,R04,Tom Bielski,5142.26,0.00,Matched,""
+C10630,C10630,Harbor Point Electric LLC,7700189,HARBOR POINT ELECTRIC,erp_id,1.0,R02,Marcus Okafor,R02,Marcus Okafor,4917.94,0.00,Matched,""
+C10427,C10427,Summit Hydraulics Inc.,7700160,Summit Hydraulics Inc.,erp_id,1.0,R02,Marcus Okafor,R02,Marcus Okafor,4714.86,0.00,Matched,""
+C10147,C10147,Granite Industries Corp.,7700121,Granite Industries Corp.,erp_id,1.0,HOUSE,House Account,HOUSE,House Account,4712.09,0.00,Matched,""
+C10854,C10854,Keystone Welding Co.,7700221,Keystone Welding Company,erp_id,1.0,R05,Alicia Moreno,R05,Alicia Moreno,4329.08,0.00,Matched,""
+C10448,C10448,Larkspur Assembly LLC,7700163,LARKSPUR ASSEMBLY,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,3529.74,0.00,Matched,""
+C10490,C10490,Riverbend Metal Works Co.,7700169,Riverbend Metal Works,erp_id,1.0,R02,Marcus Okafor,R02,Marcus Okafor,3232.79,0.00,Matched,""
+C10091,C10091,Oakmont Fabrication LLC,7700114,Oakmont Fabrication LLC,erp_id,1.0,R03,Priya Raman,R03,Priya Raman,3056.63,0.00,Matched,""
+C10679,C10679,Northgate Controls LLC,7700196,Northgate Controls,erp_id,1.0,R03,Priya Raman,R03,Priya Raman,2823.18,0.00,Matched,""
+C10651,C10651,Cascade Precision Co.,7700192,Cascade Precision,erp_id,1.0,R03,Priya Raman,R03,Priya Raman,1850.38,0.00,Matched,""
+C10658,C10658,Bramble Stamping Co.,7700193,Bramble Stamping Co.,erp_id,1.0,R04,Tom Bielski,R04,Tom Bielski,1770.02,0.00,Matched,""
+C10959,C10959,Silver Creek Industries Co.,7700235,Silver Creek Industries LLC,erp_id,1.0,R06,Grant Hollis,R06,Grant Hollis,0.00,0.00,Matched,""
+C10966,C10966,Granite Tool & Die Inc.,7700236,Granite Tool & Die,erp_id,1.0,R04,Tom Bielski,R04,Tom Bielski,0.00,0.00,Matched,""
+C10973,C10973,Ironbridge Machining LLC,7700237,Ironbridge Machining LLC,erp_id,1.0,R05,Alicia Moreno,R05,Alicia Moreno,0.00,0.00,Matched,""

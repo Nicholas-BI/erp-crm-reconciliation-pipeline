@@ -1,0 +1,163 @@
+company_id,name,domain,city,state,erp_customer_id,owner_id,lifecycle_stage,created_at
+7700101,Maple Valley Assembly Inc,maplevalleyassembly.example,Buffalo,NY,C10000,51099,customer,2018-05-15T15:00:00.000Z
+7700102,"WESTFIELD MACHINING, INC",westfieldmachining.example,Mentor,OH,C10007,51099,customer,2024-03-15T11:00:00.000Z
+7700103,Kingsley Tool & Die Inc.,kingsleytooldie.example,Elyria,OH,C10014,51099,customer,2021-09-15T16:00:00.000Z
+7700104,REDSTONE FABRICATION,redstonefabrication.example,Rockford,Illinois,C10021,51002,customer,2024-11-15T11:00:00.000Z
+7700105,Larkspur Industries Inc.,larkspurindustries.example,Toledo,OH,C10028,51005,customer,2019-08-07T10:00:00.000Z
+7700106,Hollister Controls Company,hollistercontrols.example,Canton,oh ,C10035,51001,customer,2019-04-29T14:00:00.000Z
+7700107,Ironbridge Industries LLC,ironbridgeindustries.example,Grand Rapids,mi ,C10042,51099,customer,2019-12-12T13:00:00.000Z
+7700108,"CASCADE TOOL & DIE, INC",cascadetooldie.example,Buffalo,ny ,C10049,51001,customer,2018-04-17T16:00:00.000Z
+7700109,Larkspur Machining LLC,larkspurmachining.example,Canton,Ohio, c10059 ,51003,customer,2024-09-09T09:00:00.000Z
+7700110,SUMMIT METAL WORKS,summitmetalworks.example,Flint,Michigan,C10063,51000,customer,2022-09-06T14:00:00.000Z
+7700111,Ashford Cstings,ashfordcastings.example,Grand Rapids,MI,,51001,customer,2023-01-20T11:00:00.000Z
+7700112,Larkspur Metal Works Company,larkspurmetalworks.example,Mansfield,Ohio, c10077 ,51003,customer,2022-04-01T10:00:00.000Z
+7700113,Ironbridge Controls LLC,ironbridgecontrols.example,Elkhart,IN, c10084 ,51004,customer,2020-07-30T14:00:00.000Z
+7700114,Oakmont Fabrication LLC,oakmontfabrication.example,Rockford,IL,C10091,51002,customer,2023-09-08T12:00:00.000Z
+7700115,Fairhaven Machining Inc.,fairhavenmachining.example,Mentor,OH,C10098,51003,customer,2022-03-16T17:00:00.000Z
+7700116,Harbor Point Machining Inc.,harborpointmachining.example,Erie,Pennsylvania,C10105,51001,customer,2016-12-03T16:00:00.000Z
+7700117,Harbor Point Tool & Die,harborpointtooldie.example,Grand Rapids,MI,C10112,51002,customer,2021-05-05T14:00:00.000Z
+7700118,Cedar Ridge Stamping Inc,cedarridgestamping.example,Youngstown,Ohio,C10119,51000,customer,2023-05-13T08:00:00.000Z
+7700119,Kingsley Controls Corp.,kingsleycontrols.example,Toledo,Ohio,C10126,51004,customer,2021-06-02T08:00:00.000Z
+7700120,IRONBRIDGE STAMPING,ironbridgestamping.example,Louisville,Kentucky,C10140,51002,customer,2017-05-20T12:00:00.000Z
+7700121,Granite Industries Corp.,graniteindustries.example,Buffalo,NY,C10147,51099,customer,2023-07-22T16:00:00.000Z
+7700122,Granite Metal Works,granitemetalworks.example,Toledo,OH,C10154,51000,customer,2024-11-19T17:00:00.000Z
+7700123,WESTFIELD HYDRAULICS,westfieldhydraulics.example,Canton,OH, c10168 ,51002,customer,2022-12-30T13:00:00.000Z
+7700124,Kingsley Castings Inc.,kingsleycastings.example,Erie,pa , c10175 ,51005,customer,2022-09-03T13:00:00.000Z
+7700125,Granite Precision LLC,graniteprecision.example,Rockford,Illinois,C10182,51002,customer,2017-06-06T11:00:00.000Z
+7700126,Harbor Point Precision,harborpointprecision.example,Pittsburgh,pa ,C10189,51003,customer,2022-12-24T15:00:00.000Z
+7700127,Bramble Assembly Inc.,brambleassembly.example,Mentor,oh ,C10196,51001,customer,2018-10-09T15:00:00.000Z
+7700128,Ironbridge Manufacturing Co.,ironbridgemanufacturing.example,Fort Wayne,IN,C10203,51000,customer,2020-12-24T10:00:00.000Z
+7700129,Twin Rivers Precision,twinriversprecision.example,Louisville,Kentucky,C10210,51003,customer,2018-07-14T12:00:00.000Z
+7700130,Copperline Plastics Co.,copperlineplastics.example,Akron,Ohio,C10217,51000,customer,2017-02-12T16:00:00.000Z
+7700131,Cedar Ridge Castings ,cedarridgecastings.example,Elyria,OH,C10224,51003,customer,2017-01-17T12:00:00.000Z
+7700132,Ashford Welding Company,ashfordwelding.example,Erie,PA,C10231,51003,customer,2024-02-04T11:00:00.000Z
+7700133,Ashford Welding Inc,,Erie,PA,C10231,51003,customer,2026-07-15T10:00:00.000Z
+7700134,ASHFORD FABRICATION,ashfordfabrication.example,Fort Wayne,IN,C10238,51003,customer,2020-12-06T16:00:00.000Z
+7700135,Harbor Point Plastics Corp.,harborpointplastics.example,Rockford,IL,C10245,51000,customer,2020-02-22T12:00:00.000Z
+7700136,Eastgate Castings,eastgatecastings.example,Grand Rapids,Michigan,C10252,51002,customer,2020-10-13T17:00:00.000Z
+7700137,Prairie Electric Co.,prairieelectric.example,Mansfield,Ohio,C10259,51004,customer,2024-08-06T11:00:00.000Z
+7700138,Glenwood Machining Inc.,glenwoodmachining.example,Grand Rapids,MI,C10273,51001,customer,2020-06-23T13:00:00.000Z
+7700139,Cascade Assembly,cascadeassembly.example,Flint,mi ,C10280,51005,customer,2020-08-03T09:00:00.000Z
+7700140,Eastgate Fabrication,eastgatefabrication.example,Fort Wayne,in ,C10287,51005,customer,2023-11-26T13:00:00.000Z
+7700141,Pioneer Welding Co.,pioneerwelding.example,Elkhart,IN,C10294,51005,customer,2021-03-25T17:00:00.000Z
+7700142,Bramble Tool & Die Co.,brambletooldie.example,Youngstown,OH,C10301,51005,customer,2022-11-11T12:00:00.000Z
+7700143,Bramble Plastics LLC,brambleplastics.example,Fort Wayne,IN,C10308,51002,customer,2021-07-31T12:00:00.000Z
+7700144,"CASCADE WELDING, INC",cascadewelding.example,Louisville,KY,C10315,51001,customer,2024-04-04T08:00:00.000Z
+7700145,Harbor Point Welding Company,harborpointwelding.example,Flint,MI,C10322,51001,customer,2019-07-15T14:00:00.000Z
+7700146,Prairie Welding LLC,prairiewelding.example,Erie,PA,C10329,51005,customer,2024-04-12T15:00:00.000Z
+7700147,"PIONEER INDUSTRIES, INC",pioneerindustries.example,Waukesha,Wisconsin, c10336 ,51002,customer,2019-08-18T09:00:00.000Z
+7700148,BLUE HERON METAL WORKS,blueheronmetalworks.example,Rockford,IL,C10343,51005,customer,2019-12-06T10:00:00.000Z
+7700149,Twin Rivers Castings,twinriverscastings.example,Youngstown,OH,C10350,51001,customer,2022-02-20T08:00:00.000Z
+7700150,Eastgate Metal Works Company,eastgatemetalworks.example,Rockford,IL,C10357,51000,customer,2018-02-27T17:00:00.000Z
+7700151,REDSTONE STAMPING,redstonestamping.example,Grand Rapids,MI,,51001,customer,2023-02-22T17:00:00.000Z
+7700152,Pioneer Manufacturing LLC,pioneermanufacturing.example,Mansfield,OH,,51003,customer,2021-05-24T16:00:00.000Z
+7700153,"ASHFORD ASSEMBLY, INC",ashfordassembly.example,Fort Wayne,in ,C10378,51001,customer,2016-12-08T11:00:00.000Z
+7700154,Hollister Assembly LLC,hollisterassembly.example,Elyria,Ohio,C10385,51003,customer,2019-11-18T13:00:00.000Z
+7700155,Copperline recision,copperlineprecision.example,Buffalo,New York,,51005,customer,2021-11-17T09:00:00.000Z
+7700156,Eastgate Manufacturing Corp.,eastgatemanufacturing.example,Toledo,OH,C10399,51005,customer,2021-03-23T16:00:00.000Z
+7700157,Oakmont Castings Co.,oakmontcastings.example,Elyria,Ohio,C10413,51005,customer,2017-11-27T08:00:00.000Z
+7700158,Harbor Point Hydraulics ,harborpointhydraulics.example,Rockford,Illinois,C10420,51000,customer,2020-07-11T11:00:00.000Z
+7700159,Harbor Point Hydraulics Company,,Rockford,Illinois,C10420,51000,customer,2026-01-24T10:00:00.000Z
+7700160,Summit Hydraulics Inc.,summithydraulics.example,Youngstown,Ohio,C10427,51001,customer,2024-03-23T08:00:00.000Z
+7700161,Oakmont Plastics,oakmontplastics.example,Louisville,KY,C10434,51000,customer,2020-08-01T12:00:00.000Z
+7700162,Ironbridge Assembly,ironbridgeassembly.example,Fort Wayne,in ,C10441,51000,customer,2018-09-07T10:00:00.000Z
+7700163,LARKSPUR ASSEMBLY,larkspurassembly.example,Flint,Michigan,C10448,51005,customer,2022-04-05T12:00:00.000Z
+7700164,EASTGATE ELECTRIC,eastgateelectric.example,Youngstown,Ohio,C10455,51005,customer,2019-12-07T08:00:00.000Z
+7700165,Harbor Point Fabrication,harborpointfabrication.example,Flint,MI,C10462,51000,customer,2022-12-04T14:00:00.000Z
+7700166,Blue Heron Stamping Corp.,blueheronstamping.example,Rockford,IL,C10469,51004,customer,2022-01-31T10:00:00.000Z
+7700167,"NORTHGATE ELECTRIC, INC",northgateelectric.example,Elyria,Ohio,C10476,51000,customer,2016-12-25T09:00:00.000Z
+7700168,NORTHGATE METAL WORKS,northgatemetalworks.example,Elyria,oh ,C10483,51002,customer,2017-03-12T08:00:00.000Z
+7700169,Riverbend Metal Works ,riverbendmetalworks.example,Rockford,il ,C10490,51001,customer,2020-04-16T15:00:00.000Z
+7700170,Ashford Precision Co.,ashfordprecision.example,Elkhart,IN, c10497 ,51004,customer,2017-05-08T16:00:00.000Z
+7700171,Pioneer Metal Works LLC,pioneermetalworks.example,Waukesha,WI,C10511,51000,customer,2022-12-16T11:00:00.000Z
+7700172,Copperline Electric Co.,copperlineelectric.example,Buffalo,ny ,C10518,51003,customer,2023-11-10T09:00:00.000Z
+7700173,Larkspur Manufacturing Inc.,larkspurmanufacturing.example,Grand Rapids,mi ,C10525,51001,customer,2021-11-21T16:00:00.000Z
+7700174,Summit Welding LLC,summitwelding.example,Mansfield,OH,C10532,51001,customer,2020-05-01T12:00:00.000Z
+7700175,Pioneer Assembly,pioneerassembly.example,Buffalo,NY,C10539,51001,customer,2020-04-09T08:00:00.000Z
+7700176,Pioneer Assembly LLC,,Buffalo,New York,C10539,51001,customer,2026-06-05T10:00:00.000Z
+7700177,Cascade Fabrication ,cascadefabrication.example,Flint,MI,C10546,51003,customer,2023-08-04T08:00:00.000Z
+7700178,Redstone Plastics Inc,redstoneplastics.example,Erie,PA,C10553,51003,customer,2017-10-26T15:00:00.000Z
+7700179,Driftwood Controls Co.,driftwoodcontrols.example,Pittsburgh,PA,C10560,51003,customer,2018-08-03T11:00:00.000Z
+7700180,Lakeshore Industries,lakeshoreindustries.example,Dayton,OH,C10567,51003,customer,2021-08-28T09:00:00.000Z
+7700181,HARBOR POINT INDUSTRIES,harborpointindustries.example,Elyria,OH,,51000,customer,2017-05-20T11:00:00.000Z
+7700182,Eastgate Stamping Co.,eastgatestamping.example,Waukesha,WI,C10581,51000,customer,2017-06-27T17:00:00.000Z
+7700183,Eastgate Controls,eastgatecontrols.example,Youngstown,OH,C10588,51003,customer,2022-02-03T10:00:00.000Z
+7700184,Prairie Plastics ,prairieplastics.example,Pittsburgh,PA,C10595,51002,customer,2020-04-17T12:00:00.000Z
+7700185,SILVER CREEK PLASTICS,silvercreekplastics.example,Grand Rapids,Michigan,C10602,51005,customer,2024-10-19T16:00:00.000Z
+7700186,Kingsley Plastics Inc.,kingsleyplastics.example,Grand Rapids,Michigan,C10609,51005,customer,2024-04-20T11:00:00.000Z
+7700187,Fairhaven Stamping LLC,fairhavenstamping.example,Erie,PA,,51003,customer,2019-12-08T08:00:00.000Z
+7700188,"GRANITE MANUFACTURING, INC",granitemanufacturing.example,Flint,mi ,,51002,customer,2024-03-31T15:00:00.000Z
+7700189,HARBOR POINT ELECTRIC,harborpointelectric.example,Fort Wayne,Indiana,C10630,51001,customer,2021-02-12T09:00:00.000Z
+7700190,Silver Creek Welding Inc.,silvercreekwelding.example,Canton,Ohio,C10637,51000,customer,2020-11-08T09:00:00.000Z
+7700191,BLUE HERON CONTROLS,blueheroncontrols.example,Canton,OH,C10644,51005,customer,2021-05-09T13:00:00.000Z
+7700192,Cascade Precision,cascadeprecision.example,Toledo,OH,C10651,51002,customer,2023-12-13T12:00:00.000Z
+7700193,Bramble Stamping Co.,bramblestamping.example,Elyria,oh ,C10658,51003,customer,2017-12-18T08:00:00.000Z
+7700194,Prairie Stamping Corp.,prairiestamping.example,Canton,oh ,C10665,51001,customer,2023-02-17T15:00:00.000Z
+7700195,Blue Heron Plastics Inc.,blueheronplastics.example,Erie,PA,C10672,51003,customer,2020-10-10T13:00:00.000Z
+7700196,Northgate Controls,northgatecontrols.example,Canton,OH,C10679,51002,customer,2021-04-06T13:00:00.000Z
+7700197,Ashford Hydraulics Inc.,ashfordhydraulics.example,Louisville,ky ,C10686,51003,customer,2017-11-29T17:00:00.000Z
+7700198,Cedar Ridge Metal Works,cedarridgemetalworks.example,Akron,oh ,C10693,51004,customer,2020-12-18T09:00:00.000Z
+7700199,Oakmont Machining Inc.,oakmontmachining.example,Akron,OH,C10703,51005,customer,2024-07-12T08:00:00.000Z
+7700200,Riverbend Stamping Corp.,riverbendstamping.example,Buffalo,NY, c10707 ,51001,customer,2020-02-14T09:00:00.000Z
+7700201,Summit Tool and Die Company,summittooldie.example,Fort Wayne,IN,C10714,51005,customer,2023-05-06T10:00:00.000Z
+7700202,Silver Creek Controls,silvercreekcontrols.example,Rockford,IL,C10721,51002,customer,2023-07-10T10:00:00.000Z
+7700203,Hollister Castings Inc.,hollistercastings.example,Erie,Pennsylvania,C10728,51002,customer,2018-02-08T15:00:00.000Z
+7700204,HOLLISTER FABRICATION,hollisterfabrication.example,Mansfield,Ohio,C10735,51002,customer,2023-07-12T11:00:00.000Z
+7700205,Eastgate Industries Inc,eastgateindustries.example,Canton,oh ,C10742,51005,customer,2024-07-21T17:00:00.000Z
+7700206,Pioneer Controls Company,pioneercontrols.example,Pittsburgh,PA,C10749,51000,customer,2022-10-03T10:00:00.000Z
+7700207,Pioneer Precision LLC,pioneerprecision.example,Akron,OH,C10756,51005,customer,2021-03-26T09:00:00.000Z
+7700208,KEYSTONE MACHINING,keystonemachining.example,Dayton,Ohio,C10763,51004,customer,2020-08-04T16:00:00.000Z
+7700209,Riverbend Industries,riverbendindustries.example,Toledo,OH,C10770,51000,customer,2020-08-03T12:00:00.000Z
+7700210,Bramble Controls,bramblecontrols.example,Buffalo,NY,C10777,51004,customer,2021-11-11T14:00:00.000Z
+7700211,Glenwood Hydraulics LLC,glenwoodhydraulics.example,Mentor,OH, c10784 ,51005,customer,2023-05-03T15:00:00.000Z
+7700212,Westfield Welding Corp.,westfieldwelding.example,Grand Rapids,MI, c10791 ,51004,customer,2024-11-29T12:00:00.000Z
+7700213,"CEDAR RIDGE HYDRAULICS, INC",cedarridgehydraulics.example,Toledo,Ohio,C10798,51000,customer,2017-05-01T08:00:00.000Z
+7700214,Copperline Tool & Die LLC,copperlinetooldie.example,Elkhart,Indiana,C10805,51003,customer,2020-04-12T08:00:00.000Z
+7700215,Kingsley Fabrication Company,kingsleyfabrication.example,Louisville,Kentucky,C10812,51004,customer,2022-12-23T14:00:00.000Z
+7700216,Riverbend Electric,riverbendelectric.example,Akron,Ohio, c10819 ,51005,customer,2020-01-24T08:00:00.000Z
+7700217,Copperline Fabrication ,copperlinefabrication.example,Canton,OH,C10826,51005,customer,2024-08-09T17:00:00.000Z
+7700218,Fairhaven Controls LLC,fairhavencontrols.example,Grand Rapids,Michigan,C10833,51004,customer,2017-01-22T17:00:00.000Z
+7700219,Redstone Controls,redstonecontrols.example,Mansfield,oh ,C10840,51001,customer,2021-11-13T12:00:00.000Z
+7700220,Summit Plastics LLC,summitplastics.example,Louisville,KY,C10847,51000,customer,2024-09-23T08:00:00.000Z
+7700221,Keystone Welding Company,keystonewelding.example,Dayton,OH,C10854,51004,customer,2017-12-12T08:00:00.000Z
+7700222,Fairhaven Precision Inc.,fairhavenprecision.example,Toledo,Ohio,C10861,51000,customer,2022-07-20T13:00:00.000Z
+7700223,FAIRHAVEN ASSEMBLY,fairhavenassembly.example,Grand Rapids,MI, c10868 ,51001,customer,2023-06-13T16:00:00.000Z
+7700224,Ashford Tool & Die Inc.,ashfordtooldie.example,Flint,mi ,C10875,51001,customer,2019-07-19T15:00:00.000Z
+7700225,Pioneer Machining ,pioneermachining.example,Elyria,Ohio,C10882,51004,customer,2018-09-29T10:00:00.000Z
+7700226,Maple Valley Precision,maplevalleyprecision.example,Toledo,Ohio,C10889,51002,customer,2020-03-10T14:00:00.000Z
+7700227,Keystone Manufacturing,keystonemanufacturing.example,Grand Rapids,MI,C10896,51099,customer,2021-07-24T12:00:00.000Z
+7700228,Blue Heron Fabrication,blueheronfabrication.example,Youngstown,oh ,C10903,51004,customer,2024-07-22T12:00:00.000Z
+7700229,"BLUE HERON CASTINGS, INC",blueheroncastings.example,Akron,OH,C10910,51003,customer,2018-07-12T14:00:00.000Z
+7700230,Oakmont Welding LLC,oakmontwelding.example,Mansfield,oh ,,51005,customer,2021-05-20T09:00:00.000Z
+7700231,Ironbridge Fabrication LLC,ironbridgefabrication.example,Rockford,IL,C10924,51000,customer,2020-07-30T08:00:00.000Z
+7700232,Blue Heron Machining LLC,blueheronmachining.example,Elkhart,Indiana,C10931,51004,customer,2024-02-24T13:00:00.000Z
+7700233,GRANITE MACHINING,granitemachining.example,Pittsburgh,pa ,C10938,51000,customer,2017-05-22T16:00:00.000Z
+7700234,Bramble Hydraulics,bramblehydraulics.example,Elkhart,IN,C10945,51001,customer,2022-08-07T09:00:00.000Z
+7700235,Silver Creek Industries LLC,silvercreekindustries.example,Erie,PA,C10959,51005,customer,2026-11-08T09:00:00.000Z
+7700236,Granite Tool & Die,granitetooldie.example,Mentor,oh , c10966 ,51003,customer,2026-11-16T14:00:00.000Z
+7700237,Ironbridge Machining LLC,ironbridgemachining.example,Toledo,Ohio,C10973,51004,customer,2026-11-11T15:00:00.000Z
+7700238,Twin Rivers Plastics Co.,twinriversplastics.example,Erie,Pennsylvania,,51004,lead,2026-04-20T09:00:00.000Z
+7700239,Kingsley Metal Works Co.,kingsleymetalworks.example,Buffalo,NY,,51000,lead,2026-03-05T09:00:00.000Z
+7700240,Keystone Stamping LLC,keystonestamping.example,Dayton,oh ,,51000,opportunity,2026-02-18T09:00:00.000Z
+7700241,Oakmont Hydraulics LLC,oakmonthydraulics.example,Fort Wayne,IN,,51002,lead,2026-02-06T09:00:00.000Z
+7700242,Glenwood Stamping LLC,glenwoodstamping.example,Youngstown,OH,,51001,opportunity,2026-06-27T09:00:00.000Z
+7700243,Eastgate Assembly LLC,eastgateassembly.example,Fort Wayne,IN,,51003,lead,2026-03-28T09:00:00.000Z
+7700244,Ashford Plastics LLC,ashfordplastics.example,Elyria,oh ,,51001,lead,2026-07-07T09:00:00.000Z
+7700245,Summit Manufacturing LLC,summitmanufacturing.example,Toledo,Ohio,,51004,opportunity,2026-06-22T09:00:00.000Z
+7700246,Westfield Castings Corp.,westfieldcastings.example,Mentor,OH,,51004,lead,2026-11-10T09:00:00.000Z
+7700247,Granite Electric LLC,graniteelectric.example,Erie,PA,,51001,lead,2026-08-28T09:00:00.000Z
+7700248,Summit Assembly,summitassembly.example,Rockford,Illinois,,51005,opportunity,2026-07-04T09:00:00.000Z
+7700249,Eastgate Precision Corp.,eastgateprecision.example,Elkhart,IN,,51000,lead,2026-06-08T09:00:00.000Z
+7700250,Ashford Manufacturing Inc.,ashfordmanufacturing.example,Fort Wayne,IN,,51005,opportunity,2026-04-05T09:00:00.000Z
+7700251,Maple Valley Industries,maplevalleyindustries.example,Toledo,OH,,51004,opportunity,2026-01-01T09:00:00.000Z
+7700252,Silver Creek Castings,silvercreekcastings.example,Grand Rapids,mi ,,51002,opportunity,2026-11-17T09:00:00.000Z
+7700253,Blue Heron Assembly Inc.,blueheronassembly.example,Buffalo,New York,,51003,lead,2026-04-04T09:00:00.000Z
+7700254,Juniper Plastics Co.,juniperplastics.example,Mansfield,OH,,51004,lead,2026-09-07T09:00:00.000Z
+7700255,Ironbridge Castings,ironbridgecastings.example,Erie,pa ,,51004,opportunity,2026-07-27T09:00:00.000Z
+7700256,Summit Stamping LLC,summitstamping.example,Louisville,KY,,51005,lead,2026-10-25T09:00:00.000Z
+7700257,Redstone Welding,redstonewelding.example,Erie,PA,,51004,opportunity,2026-03-26T09:00:00.000Z
+7700258,Bramble Welding Inc.,bramblewelding.example,Louisville,Kentucky,,51004,lead,2026-03-07T09:00:00.000Z
+7700259,Juniper Controls Inc.,junipercontrols.example,Erie,PA,,51005,lead,2026-06-28T09:00:00.000Z
+7700260,Lakeshore Precision Inc.,lakeshoreprecision.example,Elyria,OH,,51005,lead,2026-06-18T09:00:00.000Z
+7700261,Driftwood Precision Inc.,driftwoodprecision.example,Rockford,IL,,51004,opportunity,2026-07-26T09:00:00.000Z
+7700262,Copperline Industries Inc.,copperlineindustries.example,Mentor,OH,,51001,lead,2026-09-17T09:00:00.000Z
