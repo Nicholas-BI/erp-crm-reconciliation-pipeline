@@ -1,4 +1,4 @@
-# ERP + CRM reconciliation pipeline
+# ERP and CRM reconciliation pipeline
 
 A small, working data pipeline that pulls sales data out of an ERP and a CRM, finds where the two systems disagree, and builds reporting that sales and finance can trust: monthly sales, a customer reconciliation worklist, and a commission summary.
 
@@ -121,14 +121,18 @@ tests/                      rule-by-rule tests against the answer key, unit test
 output/                     marts (Parquet, CSV) and the data quality report
 ```
 
-## What I'd add for production
+## Next steps for production
 
 - Pull from the ERP and CRM APIs on a schedule instead of reading CSV extracts, with incremental loads keyed on last-modified dates.
 - Write cleanup items back to where they get fixed: a CRM task for each missing ERP ID, an email digest of owner conflicts before commission close.
 - Keep `dq_results` history so the trend in data quality is visible, not just today's count.
 - Move commission rates and plan rules into a maintained table with effective dates.
-- Point a Power BI model at the Parquet marts, with row-level security so each rep sees only their own commission.
+- Point a Power BI model at the Parquet marts, with row-level security so each rep sees only their own commission. The companion [Ridgeline Sales Power BI project](https://github.com/Nicholas-BI/ridgeline-sales-powerbi) is built on this pipeline's output.
 
 ## About the data
 
 The generator models about two years of activity for a fictional distributor of fasteners and MRO supplies: 140 customers, 85 parts in six product groups, about 2,700 orders, 9,000 invoice lines, 160 CRM companies and 200 deals, with seasonality, a growth trend, a few large accounts, discounts and credit memos. Names are random combinations of common words, and city names are real places used only for realism. Any resemblance to a real business is coincidence.
+
+---
+
+Part of the portfolio of Nicholas Kimber, systems analyst and Power BI developer: [project write-up](https://nicholas-bi.github.io/portfolio-site/projects/erp-crm-pipeline.html) · [portfolio site](https://nicholas-bi.github.io/portfolio-site/).
