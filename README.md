@@ -6,6 +6,10 @@ It runs end to end in about a second with Python, SQL and DuckDB, and every data
 
 **All data here is fictional.** "Ridgeline Industrial Supply" is a made-up distributor. Every company, person, part and dollar figure is generated from a fixed random seed by [`generate/generate_data.py`](generate/generate_data.py).
 
+![Data-quality report produced by the pipeline](docs/images/pipeline-dq-report.png)
+
+*The data-quality report the pipeline writes after each run.*
+
 ## The problem
 
 Most companies that run an ERP for orders and invoices and a CRM for sales activity end up with two versions of the truth:
