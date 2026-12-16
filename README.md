@@ -1,5 +1,7 @@
 # ERP and CRM reconciliation pipeline
 
+[![tests](https://github.com/Nicholas-BI/erp-crm-reconciliation-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/Nicholas-BI/erp-crm-reconciliation-pipeline/actions/workflows/ci.yml) **Python 3.12 · DuckDB · SQL** · [Project write-up](https://nicholas-bi.github.io/portfolio-site/projects/erp-crm-pipeline.html) · Part of [Nicholas Kimber's portfolio](https://nicholas-bi.github.io/portfolio-site/)
+
 A small, working data pipeline that pulls sales data out of an ERP and a CRM, finds where the two systems disagree, and builds reporting that sales and finance can trust: monthly sales, a customer reconciliation worklist, and a commission summary.
 
 It runs end to end in about a second with Python, SQL and DuckDB, and every data-quality rule is backed by a test.
@@ -140,3 +142,7 @@ The generator models about two years of activity for a fictional distributor of 
 ---
 
 Part of the portfolio of Nicholas Kimber, systems analyst and Power BI developer: [project write-up](https://nicholas-bi.github.io/portfolio-site/projects/erp-crm-pipeline.html) · [portfolio site](https://nicholas-bi.github.io/portfolio-site/).
+
+## Author
+
+Built by Nicholas Kimber, systems analyst and Power BI developer. More projects and my resume are on my [portfolio site](https://nicholas-bi.github.io/portfolio-site/), and I'm on [LinkedIn](https://www.linkedin.com/in/nicholas-kimber-12b73a276).

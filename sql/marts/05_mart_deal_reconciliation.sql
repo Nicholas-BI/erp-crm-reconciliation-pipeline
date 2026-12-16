@@ -19,4 +19,4 @@ LEFT JOIN match_deals m USING (deal_id)
 LEFT JOIN int_order_totals t ON t.order_num = m.order_num
 LEFT JOIN int_crm_owners o ON o.owner_id = d.owner_id
 WHERE d.stage = 'closedwon'
-ORDER BY status = 'Matched', d.close_date DESC;
+ORDER BY status = 'Matched', d.close_date DESC, d.deal_id;

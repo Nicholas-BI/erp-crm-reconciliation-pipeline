@@ -3,15 +3,15 @@ deal_id,deal_name,close_date,deal_amount,deal_owner,order_num,match_method,order
 990125,"CEDAR RIDGE HYDRAULICS, INC - Q PO81075",2026-10-27,19871.69,Dana Whitfield,106564,order_ref,2026-11-02,19825.64,46.05,0.0023,Matched
 990124,"CEDAR RIDGE HYDRAULICS, INC - Project PO26626",2026-10-21,13266.05,Dana Whitfield,106544,order_ref,2026-10-28,13293.31,-27.26,-0.0021,Matched
 990121,"CEDAR RIDGE HYDRAULICS, INC - Line build PO70075",2026-10-16,15601.45,Dana Whitfield,106500,order_ref,2026-10-20,15645.54,-44.09,-0.0028,Matched
-990119,Larkspur Industries Inc. - Blanket PO PO58066,2026-10-15,18912.41,Grant Hollis,106483,order_ref,2026-10-15,18950.05,-37.64,-0.002,Matched
 990118,Pioneer Machining  - Blanket PO PO59481,2026-10-15,8423.67,Alicia Moreno,106481,order_ref,2026-10-15,8446.54,-22.87,-0.0027,Matched
+990119,Larkspur Industries Inc. - Blanket PO PO58066,2026-10-15,18912.41,Grant Hollis,106483,order_ref,2026-10-15,18950.05,-37.64,-0.002,Matched
 990122,Harbor Point Tool & Die - Q PO23678,2026-10-13,26513.50,Priya Raman,106506,order_ref,2026-10-21,26503.45,10.05,0.0004,Matched
 990123,Cascade Fabrication  - Line build PO75344,2026-10-13,12523.36,Tom Bielski,106517,order_ref,2026-10-22,12569.76,-46.40,-0.0037,Matched
 990120,Pioneer Machining  - Q PO12818,2026-10-10,21875.40,Alicia Moreno,106484,order_ref,2026-10-15,21790.66,84.74,0.0039,Matched
 990117,"CEDAR RIDGE HYDRAULICS, INC - Project PO62280",2026-10-08,10671.62,Dana Whitfield,106476,inferred,2026-10-14,10633.25,38.37,0.0036,"Matched, add order number to deal"
 990116,Copperline Fabrication  - Line build PO27835,2026-10-07,9032.38,Grant Hollis,106454,order_ref,2026-10-08,9042.86,-10.48,-0.0012,Matched
-990114,"CEDAR RIDGE HYDRAULICS, INC - Project PO90996",2026-09-28,8356.77,Dana Whitfield,106444,order_ref,2026-10-06,8343.72,13.05,0.0016,Matched
 990112,Copperline Fabrication  - Q PO31457,2026-09-28,7410.39,Grant Hollis,106426,order_ref,2026-10-01,8718.10,-1307.71,-0.15,Amount differs > 5%
+990114,"CEDAR RIDGE HYDRAULICS, INC - Project PO90996",2026-09-28,8356.77,Dana Whitfield,106444,order_ref,2026-10-06,8343.72,13.05,0.0016,Matched
 990113,Kingsley Tool & Die Inc. - Project PO24836,2026-09-26,8951.21,House Account,106443,order_ref,2026-10-06,8967.28,-16.07,-0.0018,Matched
 990115,Eastgate Controls - Blanket PO PO10846,2026-09-26,19467.36,Tom Bielski,106446,order_ref,2026-10-06,19483.81,-16.45,-0.0008,Matched
 990111,Silver Creek Welding Inc. - Project PO10489,2026-09-23,16352.19,Dana Whitfield,106409,order_ref,2026-09-28,16380.66,-28.47,-0.0017,Matched
@@ -20,8 +20,8 @@ deal_id,deal_name,close_date,deal_amount,deal_owner,order_num,match_method,order
 990110,Granite Metal Works - Line build PO30192,2026-09-15,9595.16,Dana Whitfield,106392,order_ref,2026-09-23,9624.58,-29.42,-0.0031,Matched
 990107,Fairhaven Stamping LLC - Project PO27538,2026-09-13,11073.59,Tom Bielski,106356,inferred,2026-09-16,11065.37,8.22,0.0007,"Matched, add order number to deal"
 990106,"CEDAR RIDGE HYDRAULICS, INC - Project PO80635",2026-08-25,7783.08,Dana Whitfield,106301,order_ref,2026-09-03,7790.00,-6.92,-0.0009,Matched
-990105,Summit Tool and Die Company - Line build PO13159,2026-08-23,12677.85,Grant Hollis,106280,order_ref,2026-08-31,12617.98,59.87,0.0047,Matched
 990104,Copperline Tool & Die LLC - Line build PO66652,2026-08-23,34216.52,Tom Bielski,106260,order_ref,2026-08-24,34102.36,114.16,0.0033,Matched
+990105,Summit Tool and Die Company - Line build PO13159,2026-08-23,12677.85,Grant Hollis,106280,order_ref,2026-08-31,12617.98,59.87,0.0047,Matched
 990103,Bramble Tool & Die Co. - Project PO66238,2026-08-17,10885.08,Grant Hollis,106232,inferred,2026-08-17,10897.57,-12.49,-0.0011,"Matched, add order number to deal"
 990101,"CEDAR RIDGE HYDRAULICS, INC - Blanket PO PO52904",2026-08-09,18297.06,Dana Whitfield,106214,order_ref,2026-08-12,18280.96,16.10,0.0009,Matched
 990102,Ashford Hydraulics Inc. - Blanket PO PO11513,2026-08-07,9600.29,Tom Bielski,106231,order_ref,2026-08-17,9596.03,4.26,0.0004,Matched
@@ -49,17 +49,17 @@ deal_id,deal_name,close_date,deal_amount,deal_owner,order_num,match_method,order
 990079,Ironbridge Manufacturing Co. - Line build PO78678,2026-03-06,14772.56,Dana Whitfield,105555,order_ref,2026-03-06,14764.31,8.25,0.0006,Matched
 990078,Twin Rivers Precision - Blanket PO PO24192,2026-02-28,9788.01,Tom Bielski,105553,order_ref,2026-03-06,9759.84,28.17,0.0029,Matched
 990077,HOLLISTER FABRICATION - Blanket PO PO29028,2026-02-23,10415.20,Priya Raman,105538,inferred,2026-03-03,10389.94,25.26,0.0024,"Matched, add order number to deal"
-990074,Riverbend Industries - Project PO19974,2026-02-19,26384.55,Dana Whitfield,105495,order_ref,2026-02-20,26285.79,98.76,0.0038,Matched
 990073,Harbor Point Fabrication - Line build PO12413,2026-02-19,15730.09,Dana Whitfield,105493,order_ref,2026-02-19,15759.86,-29.77,-0.0019,Matched
-990076,Eastgate Manufacturing Corp. - Line build PO81598,2026-02-15,10055.81,Grant Hollis,105514,order_ref,2026-02-24,10054.56,1.25,0.0001,Matched
+990074,Riverbend Industries - Project PO19974,2026-02-19,26384.55,Dana Whitfield,105495,order_ref,2026-02-20,26285.79,98.76,0.0038,Matched
 990075,Ironbridge Manufacturing Co. - Line build PO19016,2026-02-15,7571.44,Dana Whitfield,105498,order_ref,2026-02-20,7556.63,14.81,0.002,Matched
+990076,Eastgate Manufacturing Corp. - Line build PO81598,2026-02-15,10055.81,Grant Hollis,105514,order_ref,2026-02-24,10054.56,1.25,0.0001,Matched
 990071,Pioneer Controls Company - Blanket PO PO43013,2026-02-07,21766.90,Dana Whitfield,105451,inferred,2026-02-09,21679.94,86.96,0.004,"Matched, add order number to deal"
 990070,Harbor Point Fabrication - Blanket PO PO80007,2026-02-04,9329.63,Dana Whitfield,105428,order_ref,2026-02-04,9302.22,27.41,0.0029,Matched
 990072,Eastgate Manufacturing Corp. - Line build PO63102,2026-02-02,33773.74,Grant Hollis,105471,inferred,2026-02-12,33649.10,124.64,0.0037,"Matched, add order number to deal"
 990066,Kingsley Plastics Inc. - Q PO50911,2026-01-25,11669.34,Grant Hollis,105392,order_ref,2026-01-26,11615.49,53.85,0.0046,Matched
 990067,Driftwood Controls Co. - Line build PO74164,2026-01-25,11872.92,Tom Bielski,105403,order_ref,2026-01-28,11929.00,-56.08,-0.0047,Matched
-990069,Eastgate Castings - Blanket PO PO86507,2026-01-23,8051.10,Priya Raman,105420,order_ref,2026-02-02,8053.23,-2.13,-0.0003,Matched
 990068,Eastgate Manufacturing Corp. - Project PO96295,2026-01-23,8364.10,Grant Hollis,105418,order_ref,2026-02-02,8390.14,-26.04,-0.0031,Matched
+990069,Eastgate Castings - Blanket PO PO86507,2026-01-23,8051.10,Priya Raman,105420,order_ref,2026-02-02,8053.23,-2.13,-0.0003,Matched
 990065,Driftwood Controls Co. - Q PO50386,2026-01-22,26823.99,Tom Bielski,105388,order_ref,2026-01-22,26775.74,48.25,0.0018,Matched
 990064,Eastgate Controls - Blanket PO PO36939,2026-01-17,7718.63,Tom Bielski,105385,order_ref,2026-01-21,7745.32,-26.69,-0.0034,Matched
 990063,Copperline recision - Line build PO97679,2025-12-18,9152.93,Grant Hollis,105270,order_ref,2025-12-19,9112.36,40.57,0.0045,Matched
@@ -102,8 +102,8 @@ deal_id,deal_name,close_date,deal_amount,deal_owner,order_num,match_method,order
 990023,Ashford Tool & Die Inc. - Project PO80602,2025-04-30,22466.64,Marcus Okafor,104431,order_ref,2025-05-02,22558.98,-92.34,-0.0041,Matched
 990025,Hollister Castings Inc. - Blanket PO PO47120,2025-04-30,7528.02,Priya Raman,104434,order_ref,2025-05-02,7510.71,17.31,0.0023,Matched
 990022,Granite Industries Corp. - Project PO70531,2025-04-28,20656.36,House Account,104420,order_ref,2025-04-29,16525.09,4131.27,0.25,Amount differs > 5%
-990026,Granite Metal Works - Line build PO45401,2025-04-27,13691.74,Dana Whitfield,104435,order_ref,2025-05-02,13659.39,32.35,0.0024,Matched
 990024,Granite Industries Corp. - Q PO92148,2025-04-27,37345.61,House Account,104433,order_ref,2025-05-02,37432.48,-86.87,-0.0023,Matched
+990026,Granite Metal Works - Line build PO45401,2025-04-27,13691.74,Dana Whitfield,104435,order_ref,2025-05-02,13659.39,32.35,0.0024,Matched
 990021,Harbor Point Precision - Blanket PO PO94103,2025-04-22,7968.73,Tom Bielski,104419,order_ref,2025-04-29,7943.06,25.67,0.0032,Matched
 990018,Harbor Point Fabrication - Q PO78951,2025-04-20,16308.59,Dana Whitfield,104399,order_ref,2025-04-24,16316.55,-7.96,-0.0005,Matched
 990020,Prairie Welding LLC - Q PO70356,2025-04-18,15280.74,Grant Hollis,104414,order_ref,2025-04-28,15338.82,-58.08,-0.0038,Matched
@@ -113,15 +113,15 @@ deal_id,deal_name,close_date,deal_amount,deal_owner,order_num,match_method,order
 990015,Silver Creek Welding Inc. - Q PO25198,2025-03-17,8204.80,Dana Whitfield,104251,order_ref,2025-03-17,8202.53,2.27,0.0003,Matched
 990014,Kingsley Controls Corp. - Q PO51180,2025-03-10,18949.85,Alicia Moreno,104246,order_ref,2025-03-17,18858.66,91.19,0.0048,Matched
 990012,Bramble Tool & Die Co. - Line build PO72539,2025-03-02,7858.57,Grant Hollis,104216,order_ref,2025-03-07,7893.33,-34.76,-0.0044,Matched
-990013,Larkspur Metal Works Company - Project PO79519,2025-02-25,12248.74,Tom Bielski,104218,order_ref,2025-03-07,12203.10,45.64,0.0037,Matched
 990010,Ironbridge Fabrication LLC - Project PO90388,2025-02-25,28814.01,Dana Whitfield,104190,order_ref,2025-03-03,28727.50,86.51,0.003,Matched
+990013,Larkspur Metal Works Company - Project PO79519,2025-02-25,12248.74,Tom Bielski,104218,order_ref,2025-03-07,12203.10,45.64,0.0037,Matched
 990011,Oakmont Castings Co. - Blanket PO PO96840,2025-02-24,9415.35,Grant Hollis,104196,order_ref,2025-03-03,9444.07,-28.72,-0.003,Matched
 990009,Copperline Plastics Co. - Line build PO72033,2025-02-21,14270.88,Dana Whitfield,104189,order_ref,2025-03-03,14214.61,56.27,0.004,Matched
 990008,Ironbridge Assembly - Q PO35913,2025-02-19,13102.38,Dana Whitfield,104158,order_ref,2025-02-19,13114.30,-11.92,-0.0009,Matched
 990007,"CEDAR RIDGE HYDRAULICS, INC - Blanket PO PO28550",2025-02-10,10750.76,Dana Whitfield,104151,order_ref,2025-02-17,10703.58,47.18,0.0044,Matched
 990006,Ironbridge Assembly - Blanket PO PO42278,2025-02-08,11541.28,Dana Whitfield,104149,order_ref,2025-02-17,11565.68,-24.40,-0.0021,Matched
-990004,Cascade Precision - Blanket PO PO10981,2025-02-05,38659.09,Priya Raman,104138,order_ref,2025-02-12,38777.51,-118.42,-0.0031,Matched
 990003,Larkspur Metal Works Company - Project PO22027,2025-02-05,8205.95,Tom Bielski,104115,order_ref,2025-02-05,8170.98,34.97,0.0043,Matched
+990004,Cascade Precision - Blanket PO PO10981,2025-02-05,38659.09,Priya Raman,104138,order_ref,2025-02-12,38777.51,-118.42,-0.0031,Matched
 990005,Driftwood Controls Co. - Blanket PO PO55029,2025-02-04,8652.88,Tom Bielski,104147,order_ref,2025-02-14,8694.58,-41.70,-0.0048,Matched
 990002,Blue Heron Fabrication - Project PO13642,2025-01-23,16918.84,Alicia Moreno,104082,order_ref,2025-01-27,16845.59,73.25,0.0043,Matched
 990001,Fairhaven Stamping LLC - Blanket PO PO98641,2025-01-06,17713.22,Tom Bielski,104048,order_ref,2025-01-16,17790.27,-77.05,-0.0043,Matched
